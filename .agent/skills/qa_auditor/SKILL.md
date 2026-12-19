@@ -20,7 +20,7 @@ description: Blog 專案 QA 審計技能，執行 4D 測試協議，確保 Astro
 - `draft: true` 的文章未出現在 `dist/blog/` 內
 - 新文章 slug 符合命名慣例 `YYYY/YYYY-XXXXXX/`
 
-### D3: 冪等性 (Idempotency)
+### D3: 冪等性 (Idempotency)（選跑：`QA_FULL=1 bash scripts/qa-check.sh`；需整站再建置一次，新增文章後首建會誤判）
 - 連續兩次 `npm run build`，HTML 產出的 MD5 一致
 - 無隨機產出（如時間戳注入 HTML 等）
 

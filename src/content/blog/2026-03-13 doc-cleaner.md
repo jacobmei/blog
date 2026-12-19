@@ -1,7 +1,8 @@
 ---
 title: doc-cleaner 中文文檔清洗工具
-description: 介紹 doc-cleaner：一個為繁體中文金融文件設計的開源文件清洗工具，支援完全離線運行，你的文件，不該為了整理而離開你的電腦 :)
+description: 介紹 doc-cleaner：把 PDF、Office、Apple Keynote／Numbers、EPUB 等 16 種格式的文件轉成乾淨的 Markdown 或電子書，繁體中文友好、可完全離線運行，macOS／Windows 都有桌面 App。你的文件，不該為了整理而離開你的電腦 :)
 pubDate: 2026-03-13 16:00+08:00
+updatedDate: 2026-12-19 11:47+08:00
 draft: false
 pillar: Work
 category: General
@@ -22,6 +23,17 @@ shortCode: "17vt5s"
 每個月的信用卡對帳單、保險通知、投資報告書，這些 PDF、DOCX、Excel 檔案躺在你的硬碟或信箱裡，格式五花八門，有的是純文字，有的是掃描圖片，有的還加了密碼。你想把它們整理成統一格式方便查閱，但市面上的工具不是要你上傳到雲端，就是轉出來的結果表格全部消失，喔對，還有中文變成亂碼 XD
 
 所以我為了自己方便，搞了 doc-cleaner。
+
+一開始它只是一支命令列小工具，後來越長越大，現在是這個樣子：
+
+- **桌面 App**：macOS、Windows 都有，下載後把檔案或整個資料夾拖進去，按「轉換」就好，完全不用碰指令
+- **16 種格式**：PDF、Word、Excel、PowerPoint、Apple Keynote／Numbers／Pages、EPUB、TXT、CSV，連 AutoCAD 的 DXF 工程圖都能抽出文字
+- **電子書**：txt／epub 小說可以轉成直排或橫排 EPUB，自動分章、附目錄，保留原書封面與插圖
+- **簡繁轉換**：簡轉繁（可選台灣用語）、繁轉簡，所有輸出格式都能用
+
+![Doc Cleaner 主畫面：左邊是檔案清單，右邊是設定](https://raw.githubusercontent.com/notoriouslab/doc-cleaner/main/docs/screenshots/app-main.png)*Doc Cleaner 桌面 App（截圖使用合成的示範文件）*
+
+直排電子書搭配電紙書閱讀器的樣子，可以看〈[Witch Reader：讓 Xteink X4 好讀中文的開源韌體](/blog/2026/1219-13djbm/)〉。
 
 ---
 
@@ -94,7 +106,7 @@ doc-cleaner 會先判斷 PDF 屬於哪一種，再決定處理策略。原生文
 
 - `--ai none`：不需要 API、不需要網路，純粹提取文字和表格。Mac、Linux、ARM 伺服器都能跑，但複雜的表格或文件就沒辦法搞得很漂亮
 - `--ai ollama`：用你電腦上的本地 AI 模型處理，文件不離開你的電腦，但電腦本身要更夠力一點，我目前用 iMac 2019 堪用，但會跑比較久，我就通常讓它半夜慢慢做文件清洗
-- `--ai gemini`：用 Google Gemini，效果最好，適合不敏感的文件，但其實我已經不太在意敏不敏感了，哈哈
+- `--ai gemini` 或 `--ai groq`：用雲端 AI，效果最好，適合不敏感的文件，但其實我已經不太在意敏不敏感了，哈哈
 
 ### 5. 幫你去掉廢話
 
@@ -143,6 +155,10 @@ Agent 可以用 exit code 判斷成敗（0 = 全部成功、1 = 部分失敗、2
 
 ## 開始使用
 
+最簡單的方式是下載桌面 App，不需要安裝 Python：到[下載頁](https://notoriouslab.github.io/doc-cleaner/)選 macOS 或 Windows 版。macOS 版已通過 Apple 公證，下載後直接雙擊就能開。
+
+習慣命令列或要串自動化流程的話：
+
 ```bash
 git clone https://github.com/notoriouslab/doc-cleaner.git
 cd doc-cleaner
@@ -172,7 +188,7 @@ python cleaner.py --input 你的文件.pdf --ai gemini
 ## 常見問題 Q&A
 
 **Q：我不會寫程式，能用嗎？**
-可以。安裝好 Python 之後，只需要在終端機打一行指令。如果你用 OpenClaw 之類的 AI 助手，連指令都不用自己打，直接告訴 AI「幫我用這個酷東西」就好 XD
+可以。直接下載桌面 App，把檔案拖進去按「轉換」就好。如果你用 OpenClaw 之類的 AI 助手，也可以直接告訴 AI「幫我用這個酷東西」XD
 
 **Q：和 Pandoc 有什麼不同？**
 Pandoc 是通用格式轉換工具，強項是 Word、LaTeX、HTML 之間的互轉。但它不會幫你去掉廣告、不會判斷 PDF 是掃描的還是原生的、碰到 Big5 編碼也需要你自己指定。doc-cleaner 專注在把亂七八糟的文件清洗成乾淨的 Markdown，特別針對繁體中文金融文件做了優化。
@@ -184,7 +200,7 @@ Marker 和 Docling 在 PDF 轉換上做得很好，但它們偏向學術論文�
 用 `--ai none` 模式，所有處理都在你的電腦上完成，不會有任何網路請求。用 `--ai ollama` 模式，AI 推理也是在本機跑。只有 `--ai gemini` 會把文件內容送到 Google 的伺服器。你可以根據文件的敏感程度選擇模式。
 
 **Q：支援哪些檔案格式？**
-PDF（原生文字、掃描圖片、加密）、DOCX、XLSX / XLS / CSV、TXT、Markdown。基本上你信箱或硬碟裡會有的文件格式都涵蓋了。
+PDF（原生文字、掃描圖片、加密）、Word（DOCX／DOC）、Excel（XLSX／XLS）、CSV、PowerPoint（PPTX／PPT）、Apple Keynote／Numbers／Pages、EPUB、TXT、Markdown、DXF，還有 Claude Code 的對話記錄（JSONL），共 16 種。基本上你信箱或硬碟裡會有的文件格式都涵蓋了。受 DRM 保護的電子書無法轉換。
 
 **Q：PDF 加了密碼怎麼辦？**
 安裝 `pikepdf` 套件後，用 `--password` 參數傳入密碼即可。密碼也可以放在 `.env` 檔案裡，避免每次都要輸入。
@@ -193,7 +209,7 @@ PDF（原生文字、掃描圖片、加密）、DOCX、XLSX / XLS / CSV、TXT、
 Ollama 完全免費，跑在你自己的電腦上。Gemini 有免費額度，一般個人使用不太會超過。用 `--ai none` 就完全不需要 AI，零成本。
 
 **Q：可以處理整個資料夾嗎？**
-可以。把 `--input` 指向一個資料夾，doc-cleaner 會自動處理裡面所有支援的檔案。目前不會進入子資料夾，刻意的設計，避免意外處理不該碰的檔案。
+可以。App 裡把整個資料夾拖進去，連子資料夾裡的檔案也會一起列出來。命令列則是把 `--input` 指向一個資料夾，處理裡面所有支援的檔案，但不會進入子資料夾，這是刻意的設計，避免意外處理不該碰的檔案。
 
 **Q：輸出的 Markdown 可以用在哪裡？**
 任何支援 Markdown 的工具都行：Obsidian、Notion（匯入）、HackMD、Logseq、VS Code，甚至直接用 GitHub 瀏覽。輸出檔案會附帶 YAML frontmatter（標題、日期、標籤），方便知識管理系統索引。

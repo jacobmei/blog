@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>動作圖庫：跟著小人做伸展</title>
+<meta name="description" content="18 個伸展和核心動作，看小人示範跟著做。可以轉角度、調速度，有坐著做和輕鬆版，也有每天跟著做的影片。">
+<link rel="canonical" href="https://jacobmei.com/moves-library/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="動作圖庫：跟著小人做伸展">
+<meta property="og:description" content="18 個伸展和核心動作，看小人示範跟著做。可以轉角度、調速度，有坐著做和輕鬆版，也有每天跟著做的影片。">
+<meta property="og:url" content="https://jacobmei.com/moves-library/">
+<meta property="og:image" content="https://jacobmei.com/moves-library/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/images/favicon-32.png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&display=swap">
+<style>
+/* 湖水綠的舞台帶頭，白底放文字；綠＝左、橘＝右，跟影片裡人物的色帶一致 */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b2224);--ink:light-dark(#11302f,#e8f5f2);--soft:light-dark(#4b6664,#a3bfbb);--sea:light-dark(#aedbd6,#15484a);--floor:light-dark(#93c9c3,#0f393b);--line:light-dark(#cfe3e0,#24494b);--L:light-dark(#0b8a4c,#3fd68b);--R:light-dark(#e2600c,#ff9a4a);--wood:light-dark(#a8763e,#c99a63);--mat:light-dark(#dccbf2,#4b3b6b);--shade:light-dark(#5fa19b,#08292b);--skin:light-dark(#f2bd93,#e0a67c);--hair:light-dark(#3b3430,#1b1715);--blue:light-dark(#3b6ea8,#6fa0d8);--plum:light-dark(#8c4f74,#b9769f);--pants:light-dark(#3d5163,#8aa0b3);--shoe:light-dark(#1f2a30,#dfe8ea);--pick:light-dark(#11302f,#e8f5f2);--onpick:light-dark(#ffffff,#0b2224)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;min-height:44px}
+:focus-visible{outline:3px solid var(--R);outline-offset:2px}
+h1,h2,h3,p,ul{margin:0}
+.pad{padding-inline:max(18px,calc((100% - 1240px)/2),4vw)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* 頁首 */
+#top{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;justify-content:space-between;padding-block:14px}
+#top h1{font-size:24px;line-height:1.2;font-weight:900}
+.seg{display:flex;flex-wrap:wrap;gap:4px;width:fit-content;max-width:100%;padding:4px;border-radius:28px;background:color-mix(in srgb,var(--sea) 45%,var(--bg))}
+.seg button{padding:4px 18px;border-radius:24px;font-weight:700}
+@media(max-width:480px){#top .seg button{padding-inline:12px}}
+.seg [aria-pressed=true]{background:var(--pick);color:var(--onpick)}
+
+/* 主畫面：手機由上到下是 名稱、示範、做法；電腦是左邊示範、右邊名稱和做法 */
+main{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;padding-bottom:36px}
+#where{color:var(--soft);font-weight:700}
+#name{font-size:clamp(32px,8vw,46px);line-height:1.15;font-weight:900}
+#reps{font-size:20px;font-weight:700}
+#stage{background:var(--sea);position:relative;margin-inline:calc(-1*max(18px,4vw));padding-bottom:16px}
+#cv{display:block;width:100%;height:clamp(300px,46svh,400px);touch-action:pan-y;cursor:grab}
+#cv:active{cursor:grabbing}
+#cv.near{mask-image:linear-gradient(#000 72%,transparent)}
+.low #cv{height:clamp(210px,60vw,400px)}
+#key{position:absolute;left:18px;top:12px;font-size:15px;font-weight:700;line-height:1.6;pointer-events:none}
+#key i{display:inline-block;width:18px;height:8px;border-radius:4px;margin-right:6px;vertical-align:2px}
+#cue{min-height:1.3em;margin:6px 0 14px;padding-inline:16px;text-align:center;font-size:clamp(23px,6vw,30px);font-weight:900;line-height:1.3}
+#ctl{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;padding-inline:12px}
+#ctl .seg{background:color-mix(in srgb,var(--bg) 55%,transparent)}
+#pp{min-width:84px}
+#info{display:grid;gap:16px;align-content:start}
+#vnote{color:var(--soft);margin-top:-6px}
+#how{padding-left:1.2em;font-size:18px}
+#how li{margin:6px 0}#how li::marker{color:var(--R)}
+#avoid{background:color-mix(in srgb,var(--R) 11%,var(--bg));border-radius:14px;padding:12px 16px}
+.act{display:grid;grid-template-columns:1.7fr 1fr 1fr;gap:8px}
+.act button{padding:8px 6px;border-radius:28px;font-weight:700;border:2px solid var(--line)}
+#done{border-color:var(--L)}
+#done[aria-pressed=true]{background:var(--L);color:var(--bg)}
+#next{background:var(--pick);border-color:var(--pick);color:var(--onpick)}
+@media(min-width:900px){
+main{grid-template-columns:minmax(0,1.45fr) minmax(330px,1fr);grid-template-rows:auto 1fr;column-gap:44px;padding-bottom:52px}
+#stage{grid-row:1/3;margin:0;display:flex;flex-direction:column;border-radius:24px;padding-bottom:20px}
+#cv,.low #cv{flex:1 0 clamp(320px,54vh,540px);height:0}
+#head{padding-top:12px}
+}
+
+/* 動作清單：每一集一列，左邊是集名和影片，右邊是動作 */
+#lib{border-top:2px solid var(--line);padding-block:32px 20px}
+#lib header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;align-items:baseline}
+#lib h2{font-size:30px;line-height:1.2;font-weight:900}
+#count{font-weight:700}
+#about{color:var(--soft);max-width:44em;margin-top:6px}
+.ep{display:grid;gap:14px;padding-block:28px}
+.ep+.ep{border-top:2px solid var(--line)}
+.ep h3{font-size:24px;line-height:1.3;font-weight:900}
+.films{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;color:var(--soft)}
+.films a{display:flex;gap:10px;align-items:center;min-height:44px;padding:4px 18px;border-radius:24px;border:2px solid var(--ink);color:var(--ink);text-decoration:none}
+/* 小螢幕圖示 */
+.tv{flex:none;width:26px;height:18px;border-radius:4px;background:var(--R);display:grid;place-items:center}
+.tv::after{content:'';border:5px solid transparent;border-left:8px solid var(--bg);border-right:0}
+.wait{display:flex;gap:10px;align-items:center;font-weight:700}
+.wait .tv{background:var(--soft)}
+.films a b{margin-right:auto}
+/* 上半頁的影片：封面小畫面 */
+#watch{border-top:2px solid var(--line);padding-top:16px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#watch[hidden]{display:none}
+#watch[data-n="3"]{grid-template-columns:repeat(3,minmax(0,1fr))}
+#watch[data-n="3"] .cap{flex-wrap:wrap;column-gap:8px}
+#watch .wait{grid-column:1/-1;color:var(--soft)}
+#watch a,#watch figure{display:block;margin:0;color:inherit;text-decoration:none;line-height:1.4}
+#watch .pic{display:block;position:relative}
+#watch img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:12px}
+#watch a .pic::after{content:'';position:absolute;right:8px;bottom:8px;width:40px;height:28px;border-radius:8px;background:#e2600c}
+#watch a .pic::before{content:'';position:absolute;z-index:1;right:21px;bottom:14px;border:8px solid transparent;border-left:13px solid #fff;border-right:0}
+#watch .cap{display:flex;justify-content:space-between;margin-top:6px;font-weight:700}
+#watch a:hover img{outline:3px solid var(--R)}
+.films a:hover{background:var(--pick);color:var(--onpick)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 14px;align-items:start}
+.grid button{display:block;width:100%;text-align:left;padding:0;line-height:1.4}
+.grid canvas{display:block;width:100%;aspect-ratio:1;background:var(--sea);border-radius:16px}
+.grid[data-ep=mat] canvas{aspect-ratio:3/2}
+.grid b{display:block;margin-top:8px;font-size:18px}
+.grid small{display:block;color:var(--soft);font-size:15px}
+.grid button:hover canvas{outline:3px solid var(--line)}
+.grid [aria-current=true] canvas{outline:4px solid var(--R)}
+.grid .ok small{color:var(--L);font-weight:700}
+@media(min-width:700px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}.grid[data-ep=mat]{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:1000px){.ep{grid-template-columns:230px minmax(0,1fr);gap:32px}.films{flex-direction:column;align-items:start}.films a{min-width:160px;justify-content:space-between}}
+
+footer{background:var(--sea);padding-block:28px 36px}
+footer h2{font-size:22px;font-weight:900;margin-bottom:6px}
+footer ul{padding-left:1.2em;max-width:46em}
+footer a{display:inline-block;margin-top:16px;padding-block:8px;color:inherit;font-weight:700}
+</style>
+</head>
+<body>
+<header id="top" class="pad"><h1>動作圖庫</h1><div class="seg" id="series" role="group" aria-label="選系列"></div></header>
+<main class="pad">
+<div id="head"><p id="where"></p><h2 id="name"></h2><p id="reps"></p></div>
+<section id="stage" aria-label="動作示範">
+  <canvas id="cv" tabindex="0" role="img" aria-label="小人動作示範，左右拖曳可以轉角度"></canvas>
+  <div id="key"><div><i style="background:var(--L)"></i><span id="kl">你的左邊</span></div><div><i style="background:var(--R)"></i><span id="kr">你的右邊</span></div></div>
+  <p id="cue">動作載入中…</p>
+  <div id="ctl"><div class="seg" id="views" role="group" aria-label="看的角度"></div><div class="seg" id="play"><button id="pp">暫停</button><button id="sp">速度：正常</button></div></div>
+</section>
+<section id="info" aria-label="做法">
+  <div class="seg" id="vars" role="group" aria-label="選做法"></div>
+  <p id="vnote"></p>
+  <ul id="how"></ul>
+  <p id="avoid"></p>
+  <div class="act"><button id="done"></button><button id="prev">上一個</button><button id="next">下一個</button></div>
+  <div id="watch" role="group" aria-label="這一集的影片"></div>
+</section>
+</main>
+<section id="lib" class="pad"><header><h2 id="sname"></h2><p id="count"></p></header><p id="about"></p><div id="eps"></div></section>
+<footer class="pad"><h2>做之前先看</h2><ul id="safe"></ul><a href="/">回 jacobmei.com</a></footer>
+<span id="probe" hidden></span>
+
+<script>
+{
+/* ===== 內容：要加新系列或新動作，加在這裡，再把動作資料放進 moves/<集>.json（同一個 id） =====
+   鏡像：跟影片一樣，不管轉到哪一面，綠色永遠是「你的左邊」
+   face 人物正面朝哪裡：z 站或坐、up 仰躺、down 趴跪；mat 墊子中心 [x,z]；lie 身體橫躺
+   vars：[動作資料裡的名稱, 按鈕文字, 說明, 字幕]；字幕是 [開始秒, 結束秒, 文字] */
+const SAFE=['覺得痛、頭暈、胸悶或喘不過氣，就停下來休息。','有舊傷、動過手術、骨質疏鬆、容易跌倒，或懷孕中，先問過醫師或物理治療師再做。','這裡是一般的動作示範，不能取代專業人員的個別評估。'];
+const S1=[[.2,4,'吸氣，往上提'],[5,9,'吐氣，放下'],[10.2,13,'往前，往上'],[15,18.5,'往後，放下']];
+const VIDEOS={"fly": [{"n": "跟練版", "t": "8:00", "u": "https://youtu.be/s4MZt9bWI_g", "at": "2026-12-30T23:00:00Z", "p": "covers/s4MZt9bWI_g.jpg"}, {"n": "教學版", "t": "7:30", "u": "https://youtu.be/APHQllLUYSo", "at": "2026-12-30T23:00:00Z", "p": "covers/APHQllLUYSo.jpg"}], "walk": [{"n": "跟練版", "t": "7:34", "u": "https://youtu.be/mMk2CVYZY0g", "at": "2027-01-01T23:00:00Z", "p": "covers/mMk2CVYZY0g.jpg"}, {"n": "教學版", "t": "7:35", "u": "https://youtu.be/VFdPojIwjXk", "at": "2027-01-01T23:00:00Z", "p": "covers/VFdPojIwjXk.jpg"}], "wait": [{"n": "跟練版", "t": "7:34", "u": "https://youtu.be/7ZB_aQCunsc", "at": "2027-01-03T23:00:00Z", "p": "covers/7ZB_aQCunsc.jpg"}, {"n": "教學版", "t": "7:40", "u": "https://youtu.be/5r8BE_etl_g", "at": "2027-01-03T23:00:00Z", "p": "covers/5r8BE_etl_g.jpg"}], "mat": [{"n": "一組版", "t": "14:46", "u": "https://youtu.be/brnsZMExcII", "at": "2027-01-05T23:00:00Z", "p": "covers/brnsZMExcII.jpg"}, {"n": "兩組版", "t": "26:31", "u": "https://youtu.be/1y2sdfT9QkM", "at": "2027-01-05T23:00:00Z", "p": "covers/1y2sdfT9QkM.jpg"}, {"n": "教學版", "t": "11:51", "u": "https://youtu.be/RpXlginOrd4", "at": "2027-01-05T23:00:00Z", "p": "covers/RpXlginOrd4.jpg"}]};
+const LIB=[
+{id:'fly',name:'展翅上騰',stand:true,chair:'sit',about:'每天跟著做的伸展，站著、坐著都可以。早上「展翅」，白天「行走」，晚上「等候」。',eps:[
+ {name:'展翅：打開肩膀和胸口',acts:[
+  {id:'fly-1',name:'聳肩放鬆',reps:'上提 4 次，往後繞圈 3 次',at:4.4,how:['肩膀直直往耳朵提，停一下，再慢慢放下。','換成往後繞圈：往前、往上、往後、放下。','手放鬆，只有肩膀在動。'],avoid:'頭往前伸、手臂出力、放下時用力往下壓。',cues:S1,easy:['肩膀提一半高就好。',[[3.8,8.4,'提一半高就好'],[9,13,'慢慢放下']]]},
+  {id:'fly-2',name:'展臂開胸',reps:'5 次',at:5.6,how:['兩手從身體前面抬到胸口高，再向兩邊打開。','停一下，從原路慢慢收回來。','手肘微微彎，不要打直。'],avoid:'聳肩、腰往前頂、身體後仰。',cues:[[0,5,'吸氣，往前抬，打開'],[7,12,'吐氣，收回來']],easy:['手抬到肚子高，手肘彎彎的。',[[3.5,8.2,'抬到肚子高，打開'],[9.6,14,'慢慢收回來']]]},
+  {id:'fly-3',name:'雙手上伸',reps:'5 次',at:5.6,how:['兩手從身體前面慢慢往上舉，掌心相對。','舉到舒服的高度，停一下。','從前面慢慢放下來。'],avoid:'身體往後仰、頭跟著抬起來。肩膀不舒服的人，抬到肩膀高就好。',cues:[[0,5,'吸氣，往上伸'],[7,12,'吐氣，慢慢放下']],easy:['手抬到肩膀高就好。',[[3.5,8.2,'抬到肩膀高'],[9.6,14,'慢慢放下']]]},
+  {id:'fly-4',name:'左右側彎',reps:'左右各 3 次',at:6.4,how:['一手往上舉，另一手扶腰；坐著的人扶椅面。','身體慢慢彎向另一邊，幅度小小的。','慢慢回正，手放下來，再換邊。'],avoid:'身體往前倒、身體扭轉。',cues:[[0,3,'吸氣，右手往上'],[3,7,'吐氣，彎向左邊'],[7.4,10.8,'慢慢回正'],[11,14,'吸氣，左手往上'],[14,18,'吐氣，彎向右邊'],[18.4,21.8,'慢慢回正']],easy:['兩手都不舉，只彎一點點。',[[1,6.6,'往左彎一點點'],[8,13.6,'往右彎一點點']]]}]},
+ {name:'行走：腰腿和平衡',chair:'side',acts:[
+  {id:'walk-1',name:'左右移重心',reps:'左右各 4 次',at:4.2,how:['兩腳打開，跟肩膀同寬，椅子放在手邊。','重心慢慢移到一邊，停一下，再回到中間。','兩腳都踩在地上。'],avoid:'身體歪一邊、低頭看腳。',cues:[[.2,4,'重心移到左邊'],[5,8.6,'回到中間'],[9.2,13,'重心移到右邊'],[14,17.6,'回到中間']],easy:['扶著椅背，移一點點就好。',[[.2,2.2,'手扶椅背'],[2.4,7.4,'輕輕移到左邊'],[7.5,12.4,'輕輕移到右邊']]]},
+  {id:'walk-2',name:'原地抬膝',reps:'左右各 5 次',at:3.4,how:['重心先移到一邊，站穩了再抬腳。','膝蓋不用抬高，慢慢放下，再換腳。','站不穩，就扶椅背。'],avoid:'身體往後仰、彎腰低頭。容易跌倒的人，請坐著做或扶椅背做。',cues:[[.2,3.8,'吸氣，抬起左腳'],[3.9,6.8,'吐氣，慢慢放下'],[7.2,10.8,'吸氣，抬起右腳'],[10.9,13.8,'吐氣，慢慢放下']],easy:['扶著椅背，腳抬低一點。',[[.2,2.2,'手扶椅背'],[2.4,7.4,'抬左腳，放下'],[7.5,12.4,'抬右腳，放下']]]},
+  {id:'walk-3',name:'提腳跟',reps:'7 次',at:4,how:['兩腳踩穩，身體站直。','腳跟慢慢提起來，停一下，再慢慢放下。','站不穩，就扶椅背。'],avoid:'身體往前倒、膝蓋彎。容易跌倒的人，請坐著做或扶椅背做。',cues:[[.2,4.8,'吸氣，提起腳跟'],[5,9,'吐氣，慢慢放下']],easy:['扶著椅背，提一點點就好。',[[.2,2.4,'手扶椅背'],[2.8,7.6,'提一點點'],[8,12.4,'慢慢放下']]]},
+  {id:'walk-4',name:'溫和轉腰',reps:'左右各 3 次',at:5.2,how:['兩手輕輕扶腰；坐著的人，手放大腿上。','骨盆朝前，上半身慢慢轉，頭跟著肩膀轉。','轉到舒服的角度就好，再慢慢轉回來。'],avoid:'腳和骨盆跟著轉、彎腰駝背。',cues:[[.2,5.8,'慢慢轉向左邊'],[6,9.4,'慢慢轉回中間'],[12.2,17.8,'慢慢轉向右邊'],[18,21.4,'慢慢轉回中間']],easy:['轉的幅度減半。',[[2,7,'往左轉一點點'],[7.4,12.2,'往右轉一點點']]]}]},
+ {name:'等候：放鬆、安靜',only:'sit',acts:[
+  {id:'wait-1',name:'手腕手指伸展',reps:'手腕 4 次，手指 5 次',at:14.4,hand:1,how:['坐穩，手抬到胸口前。','指尖慢慢往上，再慢慢往下。','換成手指張開，再輕輕握起來。'],avoid:'肩膀聳起來、手腕用甩的。',cues:[[2,4.4,'吸氣，指尖往上'],[4.6,7.6,'吐氣，指尖往下'],[12,14.4,'吸氣，手指張開'],[14.6,17.6,'吐氣，輕輕握起來']],easy:['手放在大腿上做。',[[3.6,7,'指尖往上，放下'],[7.6,11.6,'手指張開，合起來']]]},
+  {id:'wait-2',name:'頸部側伸',reps:'左右各 3 次',at:7.6,how:['坐正，肩膀放鬆。','頭慢慢倒向一邊，臉朝著前方。','停一下，慢慢回正，再換邊。'],avoid:'繞圈、往後仰、用手拉頭、肩膀跟著抬。頸椎不舒服或容易頭暈的人，先問過專業人員。',cues:[[0,3,'吸氣，身體坐正'],[3,7,'吐氣，倒向左邊'],[9.2,11.8,'慢慢回正'],[12,15,'吸氣，身體坐正'],[15,19,'吐氣，倒向右邊'],[21.2,23.8,'慢慢回正']],easy:['倒一半就好。',[[3.6,8.2,'往左倒一半'],[8.4,13.2,'往右倒一半']]]},
+  {id:'wait-3',name:'雙手環抱',reps:'6 次，左右手輪流在上面',at:7,how:['兩手抱住自己的上臂。','背輕輕往後拱，頭跟著低一點。','坐正，手慢慢放下來，換另一隻手在上面。'],avoid:'聳肩、身體往前趴。',cues:[[0,3.4,'吸氣，抱住上臂'],[3.6,7.4,'吐氣，背往後拱'],[7.6,9.4,'吸氣，坐正'],[9.6,11.8,'吐氣，手放下'],[12.1,15.4,'換另一隻手在上面'],[15.6,19.4,'吐氣，背往後拱'],[19.6,21.4,'吸氣，坐正'],[21.6,23.8,'吐氣，手放下']],easy:['手交疊，放在胸前就好。',[[3.6,7,'手交疊放胸前'],[10.4,13.8,'慢慢放下來']]]},
+  {id:'wait-4',name:'安靜呼吸',reps:'7 次，每次約 10 秒',at:4.6,breath:1,how:['坐穩，手放在大腿上。','慢慢吸氣，胸口打開。','慢慢吐氣，比吸氣長一點。'],avoid:'聳肩用力吸、彎腰駝背、憋氣。',cues:[[0,4,'慢慢吸氣'],[5,10,'慢慢吐氣']],easy:['不用數，自然呼吸就好。',[[3.4,6.4,'自然吸氣'],[7.4,11.8,'自然吐氣']]]}]}]},
+{id:'mat',name:'墊上練習',about:'躺著、跪著做的髖部和核心動作，左右練一樣多，比「展翅上騰」吃力。不方便上下地板的人，請做「展翅上騰」就好。',eps:[
+ {name:'墊上：髖部和核心',acts:[
+  {id:'mat-1',name:'坐姿雨刷',reps:'2 組，左右各 8 次',at:3.8,mat:[0,.04],view:'def',how:['坐在墊子上，兩手撐在身後，兩腳打開比肩膀寬。','兩膝一起慢慢倒向一邊，停一下。','回到中間，再倒向另一邊。'],avoid:'用手去壓膝蓋、髖部前側夾痛還硬撐。',cues:[[.6,4.6,'兩膝倒向左邊'],[4.6,7,'回到中間'],[7.6,11.6,'兩膝倒向右邊'],[11.6,14,'回到中間']],easy:['倒一半就好。',[[.6,4.6,'往左倒一半'],[4.6,7,'回到中間'],[7.6,11.6,'往右倒一半'],[11.6,14,'回到中間']]]},
+  {id:'mat-2',name:'臀橋',reps:'2 組，每組 12 次',at:4,mat:[0,-.07],face:'up',how:['躺著，膝蓋彎起來，兩腳踩地。','先吐氣，用臀部把骨盆推起來。','肩膀到膝蓋成一直線，停一下，再慢慢放下。'],avoid:'用腰拱起來、憋氣、膝蓋往外開或往內夾。',cues:[[.6,3,'吐氣，推起來'],[3,5,'停一下'],[5,8,'慢慢放下']],more:['兩腳的做得穩了，再試一腳伸直。左右各做 8 次；示範的是左腳踩地。',[[.6,3,'左腳踩地，推起來'],[3,5,'兩邊骨盆一樣高'],[5,8,'慢慢放下']]]},
+  {id:'mat-3',name:'死蟲',reps:'2 組，左右各 6 次',at:3.4,mat:[0,-.07],face:'up',how:['躺著，兩手指向天花板，膝蓋彎 90 度抬起來。','吐氣，左手往頭上、右腳往前伸。','收回來，再換右手和左腳。'],avoid:'腰離開地面、憋氣、伸太快。腰快要離地，就伸短一點。',cues:[[.6,3.8,'左手、右腳伸出去'],[3.8,6,'收回來'],[6.6,9.8,'右手、左腳伸出去'],[9.8,12,'收回來']],easy:['手不動，腳跟輪流點地。',[[.6,3.8,'右腳跟點地'],[3.8,6,'收回來'],[6.6,9.8,'左腳跟點地'],[9.8,12,'收回來']]]},
+  {id:'mat-4',name:'鳥狗',turn:1,view:'lside',reps:'2 組，左右各 6 次',at:4,mat:[0,.08],face:'down',how:['手在肩膀正下方，膝蓋在髖部正下方。','左手往前、右腳往後伸，停 2 秒。','收回來，再換右手和左腳。'],avoid:'腳抬太高讓腰凹下去、身體跟著轉、抬頭。',cues:[[.6,3,'左手、右腳伸直'],[3,5,'停 2 秒'],[5,7.4,'收回來'],[8,10.4,'右手、左腳伸直'],[10.4,12.4,'停 2 秒'],[12.4,14.8,'收回來']],easy:['手不動，只把一腳往後伸，腳尖點地。',[[.6,5,'右腳往後伸，點地'],[5,7.4,'收回來'],[8,12.4,'左腳往後伸，點地'],[12.4,14.8,'收回來']]]},
+  {id:'mat-5',name:'側躺抬腿',reps:'2 組，每邊 10 次',at:3,mat:[-.05,0],lie:1,how:['側躺，身體成一直線，下面的手墊在頭下。','上面的腳慢慢抬起來，腳尖朝前。','停一下，慢慢放下。做完一邊再換邊。'],avoid:'腳尖朝天花板、腳往前抬、身體往後倒。',cues:[[.5,2.6,'左腳抬起來'],[2.6,3.4,'停一下'],[3.4,5.6,'慢慢放下']],easy:['下面的膝蓋彎起來，上面的腳抬低一點。',[[.5,2.6,'抬低一點'],[2.6,3.4,'停一下'],[3.4,5.6,'慢慢放下']]]},
+  {id:'mat-6',name:'側棒式',reps:'2 組，每邊停 15 到 20 秒',at:5,mat:[-.10,.04],lie:1,how:['側躺，手肘撐在肩膀正下方，兩膝彎起來著地。','把骨盆往上推，膝蓋到頭成一直線。','穩穩停住，自然呼吸。做完一邊再換邊。'],avoid:'聳肩、臀部往後坐、憋氣。肩膀痛就不要做。',cues:[[.6,2.6,'骨盆往上推'],[2.6,8,'停住，自然呼吸'],[8,10.6,'慢慢放下']],more:['膝蓋著地做得穩了，再試兩腳伸直。',[[.6,2.6,'骨盆往上推'],[2.6,8,'停住，自然呼吸'],[8,10.6,'慢慢放下']]]}]}]}];
+
+const $=i=>document.getElementById(i),ALL=[];
+for(const s of LIB)for(const e of s.eps)for(const a of e.acts){a.s=s;a.e=e;ALL.push(a);
+ a.vars=s.stand?[...(e.only?[['sit','坐著','',a.cues]]:[['stand','站著','',a.cues],['sit','坐著','坐在穩的椅子上做，次數一樣。',a.cues]]),['easy','輕鬆版',...a.easy]]:[['main','一般','',a.cues],...(a.easy?[['easy','輕鬆版',...a.easy]]:[]),...(a.more?[['more','進階',...a.more]]:[])]}
+const VIEW={front:[-24,9,'正面'],side:[-78,9,'側面'],sideR:[78,9,'側面'],back:[156,9,'背面'],hand:[-10,6,'看手'],mside:[-90,14,'側面'],def:[-40,24,'斜角'],top:[-90,74,'上面'],xfront:[0,14,'側面'],xdef:[-30,24,'斜角'],xtop:[0,74,'上面'],lside:[90,14,'側面'],ldef:[40,24,'斜角'],ltop:[90,74,'上面']};
+let M={},cur=ALL[0],vr='',yaw=0,pit=8,vname='front',playing=!matchMedia('(prefers-reduced-motion:reduce)').matches,spd=1,clock=0,last=0,C={};
+const dayOf=()=>{const d=new Date();return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate()};
+let done={d:dayOf(),ids:[]};try{const v=JSON.parse(localStorage.getItem('moves-done'));if(v&&v.d===done.d&&Array.isArray(v.ids))done=v}catch(e){}
+const colors=()=>{for(const k of['bg','ink','sea','floor','L','R','wood','mat','shade','skin','hair','blue','plum','pants','shoe']){$('probe').style.color=`var(--${k})`;C[k]=getComputedStyle($('probe')).color}};
+
+/* ---- 取某一秒的關節位置（平滑內插、頭尾相接） ---- */
+const first=a=>a.view||(a.s.stand?'front':a.lie?'xfront':'mside');
+const track=(a,v)=>M[a.id][v];
+function joints(o,t){const n=o.n,k=o.d.length/n,x=(t*o.fps)%n,i=Math.floor(x),f=x-i,at=j=>((i+j+n)%n)*k,A=at(-1),B=at(0),D=at(1),E=at(2),P=[];
+ for(let q=0;q<k;q+=3){const p=[];for(let c=0;c<3;c++){const a=o.d[A+q+c],b=o.d[B+q+c],d=o.d[D+q+c],e=o.d[E+q+c];p.push((b+.5*f*(d-a+f*(2*a-5*b+4*d-e+f*(3*(b-d)+e-a))))/1000)}P.push(p)}return P}
+const add=(a,b,k=1)=>[a[0]+b[0]*k,a[1]+b[1]*k,a[2]+b[2]*k],sub=(a,b)=>add(a,b,-1),mid=(a,b)=>[0,1,2].map(i=>(a[i]+b[i])/2),cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]],unit=a=>{const l=Math.hypot(...a)||1;return a.map(v=>v/l)};
+/* ---- 畫一張。所有動作用同一個鏡頭距離、同一塊地面，換動作時大小不變 ---- */
+function draw(ctx,W,H,a,v,t,yw,pt,vn,small){
+ const o=track(a,v),P=joints(o,t),ra=Math.PI/180,cy=Math.cos(yw*ra),sy=Math.sin(yw*ra),cp=Math.cos(pt*ra),sp=Math.sin(pt*ra);
+ /* 鏡像：看得到人物正面時左右對調，看到背面時照原樣，綠色都在你的左邊 */
+ const seen=a.face==='up'?1:a.face==='down'?-1:cy>=-1e-9?1:-1,flip=a.turn?-1:a.s.stand?seen:-seen,F=p=>[p[0]*flip,p[1],p[2]],J=P.map(F);
+ let ce=a.mat?F([a.mat[0],.20,a.mat[1]]):[0,.575,0],sc=a.mat?Math.min(W*.455/.74,H*.39/.46):Math.min(W*.455/.52,H*.47/.70);const dist=5;
+ if(vn==='hand'){ce=mid(J[6],J[14]);sc=Math.min(W*1.35,H*1.75)}
+ const cam=p=>{const x=p[0]-ce[0],y=p[1]-ce[1],z=p[2]-ce[2],X=x*cy-z*sy,Z=x*sy+z*cy;return[X,y*cp-Z*sp,Z*cp+y*sp]},pr=p=>{const q=cam(p),k=sc*dist/(dist-q[2]);return[W/2+q[0]*k,H/2-q[1]*k,q[2],k]};
+ ctx.clearRect(0,0,W,H);ctx.lineCap=ctx.lineJoin='round';
+ const poly=(L,fill)=>{ctx.beginPath();L.forEach((p,i)=>{const q=pr(p);i?ctx.lineTo(q[0],q[1]):ctx.moveTo(q[0],q[1])});ctx.closePath();ctx.fillStyle=fill;ctx.fill()};
+ /* 地面 */
+ if(a.mat){const[mx,mz]=a.mat,[hx,hz]=a.lie?[.70,.30]:[.30,.70];poly([[-1,-1],[1,-1],[1,1],[-1,1]].map(k=>F([mx+k[0]*hx,0,mz+k[1]*hz])),C.mat)}
+ else if(vn!=='hand')poly(Array.from({length:48},(_,i)=>[.56*Math.cos(i/7.6394),0,.56*Math.sin(i/7.6394)]),C.floor);
+ const S=[],SH=[],E=Math.max(1.5,sc*.006);
+ const put=(d,f)=>S.push([d,f]),dz=p=>cam(p)[2],dep=(p,q)=>Math.max(dz(p),dz(q))*.35+(dz(p)+dz(q))*.325;
+ /* 一節肢體：兩端粗細可以不同；邊緣留一條底色，跟後面的東西分開 */
+ const cap=(p,q,r1,r2,c,b=0,edge=1,deco=[])=>put(dep(p,q)+b,()=>{const u=pr(p),m=pr(q),a1=r1*u[3],a2=r2*m[3],L=Math.hypot(m[0]-u[0],m[1]-u[1])||1,nx=-(m[1]-u[1])/L,ny=(m[0]-u[0])/L;
+  const side=(x)=>{ctx.beginPath();ctx.moveTo(u[0]+nx*(a1+x),u[1]+ny*(a1+x));ctx.lineTo(m[0]+nx*(a2+x),m[1]+ny*(a2+x));ctx.lineTo(m[0]-nx*(a2+x),m[1]-ny*(a2+x));ctx.lineTo(u[0]-nx*(a1+x),u[1]-ny*(a1+x));ctx.closePath();ctx.fill()};
+  if(edge){ctx.fillStyle=C.sea;side(E)}ctx.fillStyle=c;side(0);ctx.beginPath();ctx.arc(u[0],u[1],a1,0,7);ctx.arc(m[0],m[1],a2,0,7);ctx.fill();
+  for(const[k0,k1,x,cc]of deco){const g=k=>[u[0]+(m[0]-u[0])*k,u[1]+(m[1]-u[1])*k,(a1+(a2-a1)*k)*x],A=g(k0),B=g(k1);ctx.fillStyle=cc;ctx.beginPath();ctx.moveTo(A[0]+nx*A[2],A[1]+ny*A[2]);ctx.lineTo(B[0]+nx*B[2],B[1]+ny*B[2]);ctx.lineTo(B[0]-nx*B[2],B[1]-ny*B[2]);ctx.lineTo(A[0]-nx*A[2],A[1]-ny*A[2]);ctx.closePath();ctx.fill();if(k1>=1||k0<=0){const e=k1>=1?m:u,r=k1>=1?a2:a1;ctx.beginPath();ctx.arc(e[0],e[1],r*x,0,7);ctx.fill()}}});
+ const ball=(p,r,c,b=0,edge=0)=>put(dz(p)+b,()=>{const u=pr(p);if(edge){ctx.fillStyle=C.sea;ctx.beginPath();ctx.arc(u[0],u[1],r*u[3]+E,0,7);ctx.fill()}ctx.fillStyle=c;ctx.beginPath();ctx.arc(u[0],u[1],r*u[3],0,7);ctx.fill()});
+ const blob=(L,w,c,b=0)=>put(L.reduce((s,p)=>s+dz(p),0)/L.length+b,()=>{const Q=L.map(pr);for(const[cc,x]of[[C.sea,E*2],[c,0]]){ctx.fillStyle=ctx.strokeStyle=cc;ctx.lineWidth=sc*w+x;ctx.beginPath();Q.forEach((u,i)=>i?ctx.lineTo(u[0],u[1]):ctx.moveTo(u[0],u[1]));ctx.closePath();ctx.stroke();ctx.fill()}});
+ const at=(p,q,k)=>add(p,sub(q,p),k);
+ /* 椅子 */
+ const ch=v==='sit'||a.e.only?'sit':a.e.chair==='side'?'side':'';
+ if(ch){const T=p=>F(ch==='sit'?p:[-.352-p[2],p[1],p[0]]),bb=ch==='sit'?-.16:0,w=.135,bk=-.115,fr=.17,sh=.272,cl=(p,q)=>{cap(T(p),T(q),.010,.010,C.wood,0,0);SH.push([T(p),T(q)])};
+  for(const x of[-w,w]){cl([x,0,fr],[x,sh,fr]);cl([x,0,bk],[x,.6,bk])}for(const y of[.42,.58])cl([-w,y,bk],[w,y,bk]);blob([[-w,sh,bk],[w,sh,bk],[w,sh,fr],[-w,sh,fr]].map(T),.018,C.wood,bb)}
+ /* 身體各點 */
+ const[pv,sm,nk]=J,hu=unit(sub(J[21],J[3])),fw=unit(sub(J[20],J[3])),hd=add(J[3],hu,-.016),ear=cross(hu,fw),lt=unit(sub(J[4],J[12])),hw=unit(sub(J[8],J[16]));
+ const br=o.br?(()=>{const x=(t*o.fps)%o.n,i=Math.floor(x);return(o.br[i]*(1-x+i)+o.br[(i+1)%o.n]*(x-i))/160})():0,top=v==='sit'||a.e.only?C.plum:C.blue;
+ const hand=(w,q,c,r)=>{if(!a.hand)cap(w,at(w,q,.72),r,r*.8,c)},fing=(i,w,c,r)=>{if(a.hand)for(let k=0;k<5;k++){const q=22+(i*5+k)*3;cap(w,J[q],r*1.15,r,c,0,0);cap(J[q],J[q+1],r,r*.95,c);cap(J[q+1],J[q+2],r*.95,r*.85,c)}};
+ const eyes=(c,r,x)=>{if(cam(add(hd,fw,.06))[2]-dz(hd)<.01)return;for(const k of[-1,1])ball(add(add(add(hd,fw,.066),ear,.024*k),hu,x?-.004:.006),r,c,.09);if(x){const M=[-1,-.5,0,.5,1].map(x=>add(add(add(hd,fw,.064),ear,.018*x),hu,-.041+.008*x*x));for(let q=0;q<4;q++)cap(M[q],M[q+1],.0034,.0034,c,.09,0)}};
+ const limbs=[[J.slice(4,12),C.L,0],[J.slice(12,20),C.R,1]];
+ for(const[[s,e,w,h,hp,k,n,to]]of limbs)SH.push([s,e],[e,w],[w,h],[hp,k],[k,n],[n,to]);SH.push([pv,sm],[sm,nk],[nk,hd]);
+ {
+  const dn=unit(sub(pv,sm)),dot=(p,q)=>p[0]*q[0]+p[1]*q[1]+p[2]*q[2];
+  for(const[[s,e,w,h,hp,k,n,to],c,i]of limbs){const m=at(s,e,.62),tb=dot(unit(sub(k,hp)),dn)>.55?-.12:0;
+   cap(m,e,.024,.022,C.skin);cap(s,m,.036,.034,top,.004,1,[[.72,.98,1.04,c]]);cap(e,w,.022,.017,C.skin,0,1,[[.66,.90,1.22,c]]);hand(w,h,C.skin,.019);fing(i,w,C.skin,.0085);
+   cap(hp,k,.046,.036,C.pants,tb,1,[[.86,1,1.08,c]]);cap(k,n,.035,.026,C.pants,0,1,[[0,.10,1.11,c],[.82,.94,1.12,c]]);cap(n,at(n,to,.95),.026,.022,C.shoe)}
+  blob([add(nk,lt,.060),add(sm,lt,.040+.03*br),add(pv,hw,.036),add(pv,hw,-.036),add(sm,lt,-.040-.03*br),add(nk,lt,-.060)],.080+.03*br,top,-.01);
+  cap(at(nk,hd,.12),at(nk,hd,.6),.024,.024,C.skin,-.005,0);
+  /* 頭髮：整顆頭先畫成頭髮，再把臉和脖子那一側畫成膚色；髮際線在額頭，兩側到耳朵，後面到後頸，稍微旁分 */
+  for(const k of[-1,1])ball(add(add(hd,ear,.070*k),hu,-.012),.015,C.skin,.003);
+  const n=unit(add(add(add([0,0,0],hu,-.70),fw,.70),ear,.13)),e1=unit(cross(n,ear)),e2=cross(n,e1),G=1.33;
+  /* 臉朝鏡頭：先畫頭髮再蓋上臉；背對鏡頭：先畫膚色再蓋上頭髮。蓋上去的那塊看得見的部分一定是凸的，取外框就好 */
+  const face=dz(add(hd,n,.1))>=dz(hd);ball(hd,.076,face?C.hair:C.skin,.001,1);
+  put(dz(hd)+.002,()=>{const pts=[],g0=face?0:G,g1=face?G:Math.PI;
+   for(let i=0;i<=10;i++)for(let j=0;j<32;j++){const g=g0+(g1-g0)*i/10,b=j/32*6.2832,d=add(add(add([0,0,0],n,Math.cos(g)),e1,Math.sin(g)*Math.cos(b)),e2,Math.sin(g)*Math.sin(b)),p=add(hd,d,.0763);if(dz(p)>dz(hd)-.003)pts.push(pr(p))}
+   if(pts.length<3)return;pts.sort((a,b)=>a[0]-b[0]||a[1]-b[1]);const half=L=>{const s=[];for(const p of L){while(s.length>1&&(s.at(-1)[0]-s.at(-2)[0])*(p[1]-s.at(-2)[1])-(s.at(-1)[1]-s.at(-2)[1])*(p[0]-s.at(-2)[0])<=0)s.pop();s.push(p)}return s.slice(0,-1)},Q=[...half(pts),...half(pts.reverse())];
+   ctx.fillStyle=face?C.skin:C.hair;ctx.beginPath();Q.forEach((u,i)=>i?ctx.lineTo(u[0],u[1]):ctx.moveTo(u[0],u[1]));ctx.closePath();ctx.fill()});
+  eyes(C.hair,.0085,1);
+ }
+ /* 影子 */
+ if(vn!=='hand'){ctx.strokeStyle=C.shade;ctx.globalAlpha=.5;ctx.lineWidth=sc*.034;ctx.beginPath();for(const[p,q]of SH){const u=pr([p[0]+p[1]*.16,0,p[2]-p[1]*.10]),m=pr([q[0]+q[1]*.16,0,q[2]-q[1]*.10]);ctx.moveTo(u[0],u[1]);ctx.lineTo(m[0],m[1])}ctx.stroke();ctx.globalAlpha=1}
+ S.sort((x,y)=>x[0]-y[0]).forEach(s=>s[1]());
+ /* 呼吸圈 */
+ if(o.br&&!small){const r=Math.min(W,H)*.07,x=W*.15,y=H*.62;ctx.lineWidth=Math.max(3,r*.08);ctx.strokeStyle=C.ink;ctx.globalAlpha=.35;ctx.beginPath();ctx.arc(x,y,r*1.5,0,7);ctx.stroke();ctx.globalAlpha=1;ctx.fillStyle=C.bg;ctx.beginPath();ctx.arc(x,y,r*(.7+.8*br),0,7);ctx.fill()}
+}
+const fit=c=>{const d=Math.min(devicePixelRatio||1,2),w=Math.round(c.clientWidth*d),h=Math.round(c.clientHeight*d);if(c.width!==w||c.height!==h){c.width=w;c.height=h}return[c.getContext('2d'),w,h]};
+let cueNow=null;
+function paint(){if(!M[cur.id])return;const[g,w,h]=fit($('cv'));if(!w)return;const o=track(cur,vr),T=o.n/o.fps,t=clock%T;draw(g,w,h,cur,vr,t,yaw,pit,vname);
+ const c=cur.vars.find(x=>x[0]===vr)[3].find(x=>t>=x[0]&&t<x[1]),s=c?c[2]:'';if(s!==cueNow)$('cue').textContent=cueNow=s}
+function loop(n){const dt=Math.min(.1,(n-last)/1000);last=n;if(playing&&M[cur.id]){clock+=dt*spd;paint()}requestAnimationFrame(loop)}
+
+const btn=(t,p,f)=>{const b=document.createElement('button');b.type='button';b.textContent=t;b.setAttribute('aria-pressed',p);b.onclick=f;return b};
+const setView=n=>{vname=n;[yaw,pit]=VIEW[n];views();paint()};
+const views=()=>{$('cv').classList.toggle('near',vname==='hand');const L=cur.s.stand?['front',cur.e.chair==='side'?'sideR':'side','back',...(cur.hand?['hand']:[])]:cur.lie?['xfront','xdef','xtop']:cur.turn?['lside','ldef','ltop']:['mside','def','top'];$('views').replaceChildren(...L.map(n=>btn(VIEW[n][2],vname===n,()=>setView(n))))};
+function setVar(v){vr=v;clock=0;cueNow=null;$('vars').replaceChildren(...cur.vars.map(x=>btn(x[1],x[0]===v,()=>setVar(x[0]))));const n=cur.vars.find(x=>x[0]===v)[2];$('vnote').textContent=n;$('vnote').hidden=!n;if(!playing)clock=cur.at;paint()}
+function marks(){const on=done.ids.includes(cur.id),L=ALL.filter(a=>a.s===cur.s);$('done').setAttribute('aria-pressed',on);$('done').textContent=on?'今天做完了':'標記今天做完';$('count').textContent=`今天做完 ${L.filter(a=>done.ids.includes(a.id)).length}／${L.length} 個`;
+ for(const b of document.querySelectorAll('.grid button')){const a=ALL.find(x=>x.id===b.dataset.id),k=done.ids.includes(a.id);b.className=k?'ok':'';b.querySelector('small').textContent=k?'今天做完了':a.reps;b.setAttribute('aria-current',a===cur)}}
+function thumbs(){for(const c of document.querySelectorAll('.grid canvas')){const a=ALL.find(x=>x.id===c.parentNode.dataset.id);if(!M[a.id])continue;const [g,w,h]=fit(c),v=VIEW[first(a)];if(w)draw(g,w,h,a,a.vars[0][0],a.at,v[0],v[1],'',1)}}
+let shown=null;
+/* 動作資料：一集一個檔案 moves/<集>.json，<集>就是動作 id 的前半（fly-1 → fly）；看到哪一集才讀哪一集 */
+const base=location.pathname.replace(/\/([^/]*\.html)?$/,''),box=$('motion'),wait={},epOf=a=>a.id.split('-')[0];
+if(box)M=JSON.parse(box.textContent);
+const load=k=>wait[k]||=(box?Promise.resolve():fetch(base+'/moves/'+k+'.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{Object.assign(M,d);thumbs()})).catch(e=>{delete wait[k];throw e});
+const need=a=>{if(M[a.id])return;$('cue').textContent='動作載入中…';load(epOf(a)).then(()=>{if(cur!==a)return;if(!M[a.id])throw 0;$('cue').textContent='';cueNow=null;clock=playing?0:a.at;paint()}).catch(()=>{if(cur===a)$('cue').textContent=location.protocol==='file:'?'這是網站用的版本，要放到網站上才會動。':'動作資料沒有載入，請重新整理頁面。'})};
+const near=new IntersectionObserver(L=>{for(const x of L)if(x.isIntersecting){near.unobserve(x.target);load(x.target.dataset.ep).catch(()=>{})}},{rootMargin:'300px'});
+/* 影片：到了公開時間才出現連結。films 放在動作清單，watch 是上半頁的封面小畫面 */
+const mk=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e},tv=()=>{const i=mk('i','tv');i.setAttribute('aria-hidden','true');return i};
+const live=V=>Date.now()>=new Date(V[0].at),link=v=>{const a=mk('a');a.href=v.u;a.target='_blank';a.rel='noopener';return a};
+const soon=V=>{const p=mk('p','wait');p.append(tv(),V?'影片 '+new Date(V[0].at).toLocaleString('zh-TW',{timeZone:'Asia/Taipei',month:'numeric',day:'numeric'})+' 早上 7 點公開':'影片製作中');return p};
+function films(k){const d=mk('div','films'),V=VIDEOS[k];if(!V||!live(V)){d.append(soon(V));return d}for(const v of V){const a=link(v);a.append(tv(),mk('b','',v.n),mk('span','',v.t));d.append(a)}return d}
+function watch(k){const w=$('watch'),V=VIDEOS[k];if(w.dataset.k===k)return;w.dataset.k=k;w.dataset.n=V?V.length:0;w.hidden=!V;w.replaceChildren();if(!V)return;const on=live(V);if(!on)w.append(soon(V));
+ for(const v of V){const a=on?link(v):mk('figure'),p=mk('span','pic'),m=mk('img'),c=mk('span','cap');m.src=v.p;m.alt='';m.width=640;m.height=360;c.append(mk('span','',v.n),mk('span','',v.t));p.append(m);a.append(p,c);w.append(a)}}
+function shelf(){if(shown===cur.s)return;shown=cur.s;$('series').replaceChildren(...LIB.map(s=>btn(s.name,s===cur.s,()=>go(s.eps[0].acts[0]))));$('sname').textContent=cur.s.name;$('about').textContent=cur.s.about;
+ $('kl').textContent='你的左邊';$('kr').textContent='你的右邊';
+ $('eps').replaceChildren(...cur.s.eps.flatMap(e=>{const h=document.createElement('h3'),d=document.createElement('div');h.textContent=e.name;d.className='grid';d.dataset.ep=epOf(e.acts[0]);for(const a of e.acts){const b=document.createElement('button');b.type='button';b.dataset.id=a.id;const n=document.createElement('b');n.textContent=a.name;b.append(document.createElement('canvas'),n,document.createElement('small'));b.onclick=()=>{go(a);$('top').scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};d.append(b)}const w=document.createElement('section'),l=document.createElement('div'),[t,u]=e.name.split('：'),p=document.createElement('p');w.className='ep';h.textContent=t;p.textContent=u||'';l.append(h,p,films(epOf(e.acts[0])));w.append(l,d);return[w]}));near.disconnect();for(const d of document.querySelectorAll('.grid'))near.observe(d);thumbs()}
+function show(a){cur=a;$('stage').className=a.mat?'low':'';watch(epOf(a));{const L=a.e.acts;$('where').textContent=a.e.name.split('：')[0]+'　'+(L.indexOf(a)+1)+'／'+L.length}$('name').textContent=a.name;$('reps').textContent=a.reps;$('how').replaceChildren(...a.how.map(t=>{const l=document.createElement('li');l.textContent=t;return l}));const b=document.createElement('b');b.textContent='避免：';$('avoid').replaceChildren(b,a.avoid);
+ shelf();vname=first(a);[yaw,pit]=VIEW[vname];views();setVar(a.vars[0][0]);need(a);marks()}
+const go=a=>{if(location.hash.slice(1)===a.id)show(a);else location.hash=a.id};
+const route=()=>show(ALL.find(a=>a.id===location.hash.slice(1))||ALL[1]);
+addEventListener('hashchange',route);
+const step=k=>{const L=ALL.filter(a=>a.s===cur.s);go(L[(L.indexOf(cur)+k+L.length)%L.length])};$('next').onclick=()=>step(1);$('prev').onclick=()=>step(-1);
+$('done').onclick=()=>{if(done.d!==dayOf())done={d:dayOf(),ids:[]};const i=done.ids.indexOf(cur.id);i<0?done.ids.push(cur.id):done.ids.splice(i,1);try{localStorage.setItem('moves-done',JSON.stringify(done))}catch(e){}marks()};
+const pp=()=>{$('pp').textContent=playing?'暫停':'播放'};$('pp').onclick=()=>{playing=!playing;pp()};pp();
+$('sp').onclick=()=>{spd=spd===1?2:spd===2?.5:1;$('sp').textContent='速度：'+(spd===1?'正常':spd===2?'快':'慢')};
+let dr=null;const cv=$('cv'),turn=(dx,dy)=>{if(vname==='hand')[yaw,pit]=VIEW.front;vname='';yaw=((yaw-dx*.5+540)%360)-180;pit=Math.max(2,Math.min(80,pit+dy*.3));views();paint()};
+cv.onpointerdown=e=>{dr=[e.clientX,e.clientY];cv.setPointerCapture(e.pointerId)};cv.onpointermove=e=>{if(!dr)return;const d=e.pointerType==='mouse'?e.clientY-dr[1]:0;if(Math.abs(e.clientX-dr[0])+Math.abs(d)<2)return;turn(e.clientX-dr[0],d);dr=[e.clientX,e.clientY]};cv.onpointerup=cv.onpointercancel=()=>{dr=null};
+cv.onkeydown=e=>{const k={ArrowLeft:[-30,0],ArrowRight:[30,0]}[e.key];if(k){e.preventDefault();turn(...k)}};
+$('safe').replaceChildren(...SAFE.map(t=>{const l=document.createElement('li');l.textContent=t;return l}));
+const redo=()=>{colors();thumbs();paint()};
+const mo=new MutationObserver(redo);mo.observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});matchMedia('(prefers-color-scheme:dark)').addEventListener('change',redo);
+const ro=new ResizeObserver(()=>{thumbs();paint()});ro.observe(cv);
+colors();route();
+requestAnimationFrame(n=>{last=n;loop(n)});
+}
+</script>
+</body>
+</html>

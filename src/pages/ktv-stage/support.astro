@@ -1,0 +1,15 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import { Content, frontmatter } from "./_support.md";
+---
+
+<BaseLayout title={frontmatter.title} description="天音閣 KTV Stage 的常見問題與聯絡方式。">
+  <article class="article-layout">
+    <div class="article-main">
+      <h1 class="section-title">{frontmatter.title}</h1>
+      <div class="article-prose">
+        <Content />
+      </div>
+    </div>
+  </article>
+</BaseLayout>

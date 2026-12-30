@@ -5,7 +5,7 @@ import { buildPostUrl, getBlogPosts, getDisplayDate, getEffectiveDate, getPostCa
 import { formatDate } from "@/utils/date";
 import { withBase } from "@/utils/paths";
 import { cleanPostTitle } from "@/utils/title";
-import { classifyPostTags } from "@/utils/blogTags";
+import { classifyPost } from "@/utils/postTags";
 import { topicToRouteSegment } from "@/utils/topicRoutes";
 import { verifyArticleSignature } from "@/utils/articleSignature";
 import { getWeb3PublicConfig } from "@/utils/web3Config";
@@ -89,12 +89,7 @@ const signerEnsStatusHint =
   signerEnsStatusText === "待驗證"
     ? signerEnsProfile?.verificationMessage ?? "請檢查 ENS 正反向設定"
     : null;
-const classifiedCurrent = classifyPostTags({
-  title: postTitle,
-  description: post.data.description,
-  body: post.body,
-  tags: post.data.tags
-});
+const classifiedCurrent = classifyPost(post);
 const semanticTagsCurrent = [
   ...classifiedCurrent.topics,
   ...classifiedCurrent.keywords,
@@ -182,7 +177,8 @@ const faqStructuredData =
 const baseTitle = normalizeTitle(postTitle);
 const baseDate = getEffectiveDate(post).getTime();
 
-const relatedCandidates = allPosts
+// 舊網址的轉址頁不顯示相關文章，不用計算。
+const relatedCandidates = (isLegacyPath ? [] : allPosts)
   .filter((item) => item.id !== post.id)
   .filter((item) => {
     const candidateTitleClean = cleanPostTitle(item.data.title);
@@ -196,12 +192,7 @@ const relatedCandidates = allPosts
     return !(nearDuplicate && nearDate);
   })
   .map((item) => {
-    const classifiedItem = classifyPostTags({
-      title: cleanPostTitle(item.data.title),
-      description: item.data.description,
-      body: item.body,
-      tags: item.data.tags
-    });
+    const classifiedItem = classifyPost(item);
     const semanticItemTags = [
       ...classifiedItem.topics,
       ...classifiedItem.keywords,

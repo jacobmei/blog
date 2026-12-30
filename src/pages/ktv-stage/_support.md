@@ -12,6 +12,14 @@ title: 天音閣 KTV Stage 支援
 
 開啟 Chrome「強化防護」的人會看到這個提醒。天音閣剛上架，Google 通常要幾個月才會把新的開發人員列入信任名單。確認是從 [Chrome 線上應用程式商店](https://chromewebstore.google.com/detail/cnlgelimdpfefhnnbipjijeleblicjjj)安裝後，按「繼續安裝」即可。
 
+### 可以裝在手機、iPad 或平板上嗎？
+
+不行，播放要用電腦版 Chrome。手機和平板可以掃 QR Code 點歌和遙控。我們實際用 iPad 測過，Safari 不讓其他程式調整 YouTube 的聲音，所以目前沒辦法做播放版。
+
+### 手機可以當麥克風嗎？
+
+不行。聲音經過網路會慢一點，唱起來對不上。請把麥克風接到喇叭或混音器。
+
 ### 裝好後沒有反應
 
 重新整理已經開著的 YouTube 分頁，再按工具列的「天音閣」圖示。
@@ -23,6 +31,12 @@ title: 天音閣 KTV Stage 支援
 ### 顯示「無法接上音訊」
 
 可能和其他音效擴充功能衝突。請停用它們，再重新整理頁面。
+
+### 只是看 YouTube，影片上也出現天音閣
+
+這是 0.6.0 的問題，從 0.6.1 起修正：沒有待播的歌、也沒開手機點歌時，影片上不會再顯示。0.6.1 通過 Chrome 商店審查後會自動更新，可以在 `chrome://extensions` 查看目前的版本。
+
+0.6.1 以上也可以在側邊面板靠近最下面的地方，關掉「在影片上顯示天音閣」。還沒更新到 0.6.1 時，想先完全關掉，請到 `chrome://extensions` 停用天音閣，再重新整理 YouTube 頁面。
 
 ### 聲音聽起來悶悶的
 
@@ -63,6 +77,9 @@ YouTube 改版，或要求先同意 Cookie 時，可能會搜尋不到。請先�
 Questions or suggestions: [sitedirector@gmail.com](mailto:sitedirector@gmail.com). Please include your system (Mac or Windows), your Chrome and KTV Stage versions, a link to the video, and any message you see.
 
 - **"This extension is not trusted by Enhanced Safe Browsing":** Chrome shows this to people who turned on Enhanced protection. KTV Stage is new, and Google generally takes a few months to trust a new developer. Check that you are installing from the [Chrome Web Store](https://chromewebstore.google.com/detail/cnlgelimdpfefhnnbipjijeleblicjjj), then choose Continue to install.
+- **Phones, iPads and tablets:** they are for requests and the remote. Songs play in Chrome on a computer. We tested on an iPad: Safari does not let other programs change the sound of YouTube, so there is no version that plays there.
+- **Using a phone as a microphone:** not possible; the sound would arrive late. Connect microphones to a speaker or mixer.
+- **KTV Stage appears on the video although you only watch YouTube:** fixed from version 0.6.1. Chrome updates by itself once the Chrome Web Store has approved that version. From that version on you can also switch off Show KTV Stage on the Video near the bottom of the side panel. Until then, turn KTV Stage off at `chrome://extensions` and reload YouTube.
 - **Nothing happens after installing:** reload any YouTube tabs that were already open, then click the KTV Stage icon.
 - **No sound, or the first song does not start:** click once on the video. Chrome only lets a page play sound after someone has clicked there.
 - **It could not connect to the audio:** turn off other sound extensions and reload the page.

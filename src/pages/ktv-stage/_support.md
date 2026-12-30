@@ -8,6 +8,10 @@ title: 天音閣 KTV Stage 支援
 
 ## 常見問題
 
+### 安裝時顯示「安全瀏覽強化防護功能不信任這個擴充功能」
+
+開啟 Chrome「強化防護」的人會看到這個提醒。天音閣剛上架，Google 通常要幾個月才會把新的開發人員列入信任名單。確認是從 [Chrome 線上應用程式商店](https://chromewebstore.google.com/detail/cnlgelimdpfefhnnbipjijeleblicjjj)安裝後，按「繼續安裝」即可。
+
 ### 裝好後沒有反應
 
 重新整理已經開著的 YouTube 分頁，再按工具列的「天音閣」圖示。
@@ -58,6 +62,7 @@ YouTube 改版，或要求先同意 Cookie 時，可能會搜尋不到。請先�
 
 Questions or suggestions: [sitedirector@gmail.com](mailto:sitedirector@gmail.com). Please include your system (Mac or Windows), your Chrome and KTV Stage versions, a link to the video, and any message you see.
 
+- **"This extension is not trusted by Enhanced Safe Browsing":** Chrome shows this to people who turned on Enhanced protection. KTV Stage is new, and Google generally takes a few months to trust a new developer. Check that you are installing from the [Chrome Web Store](https://chromewebstore.google.com/detail/cnlgelimdpfefhnnbipjijeleblicjjj), then choose Continue to install.
 - **Nothing happens after installing:** reload any YouTube tabs that were already open, then click the KTV Stage icon.
 - **No sound, or the first song does not start:** click once on the video. Chrome only lets a page play sound after someone has clicked there.
 - **It could not connect to the audio:** turn off other sound extensions and reload the page.

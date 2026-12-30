@@ -6,7 +6,7 @@ title: 天音閣 KTV Stage
 
 天音閣是 Chrome 擴充功能。在 YouTube 播放頁旁邊打開側邊面板，搜尋歌名、排好清單，就能一首接一首唱。免費，不用帳號。
 
-> 準備上架 Chrome 線上應用程式商店，上架後這裡會放安裝連結。
+**[到 Chrome 線上應用程式商店安裝](https://chromewebstore.google.com/detail/cnlgelimdpfefhnnbipjijeleblicjjj)**
 
 ![左邊是 YouTube 影片，右邊是天音閣側邊面板](/images/ktv-stage-1-overview.jpg)
 
@@ -60,7 +60,7 @@ title: 天音閣 KTV Stage
 - Controls on the video, in fullscreen too
 - Phone requests: guests scan a QR code to request songs and use the remote, on Wi-Fi or mobile data. Messages are end-to-end encrypted
 
-It is being prepared for the Chrome Web Store. The install link will appear here.
+**[Install from the Chrome Web Store](https://chromewebstore.google.com/detail/cnlgelimdpfefhnnbipjijeleblicjjj)**
 
 Guide Vocal is not AI vocal separation, so results vary by song. KTV Stage does not download video or audio, does not block ads and never skips them by itself. There are no lyrics.
 

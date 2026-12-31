@@ -35,6 +35,8 @@ title: 天音閣 KTV Stage
 - **大家評分**：唱完給星星，當場公布成績，還有評分排行。由在場的人評分，不是機器評分。
 - **公平輪流**：有別人點歌時，同一個人不會一直連唱。全家共用一支手機也能一直點。
 
+**不在同一個地方也能一起唱**：開 Zoom 或 Google Meet，一個人放歌並分享畫面，大家在自己家裡用手機點歌、送彈幕、打分數。[怎麼設定](/ktv-stage/support/#朋友在不同地方可以一起唱嗎)
+
 內容加密後才傳送，我們看不到你們的歌單。一個人唱不用開啟，也不會連到我們的伺服器。
 
 ![掌聲、愛心和彈幕飛上影片，中間是評分成績，旁邊是手機遙控畫面](/images/ktv-stage-v2-2-party.jpg)
@@ -111,6 +113,8 @@ title: 天音閣 KTV Stage
 
 - **[Web version](https://ktv.jacobmei.com/sing/)** (in Chinese): nothing to install. Works on computers, phones, tablets and TVs with a web browser. Choose from a list of popular songs or paste a YouTube link. Phone requests, messages and ratings for up to 8 phones. No key change or Guide Vocal.
 - **[Chrome extension](https://chromewebstore.google.com/detail/cnlgelimdpfefhnnbipjijeleblicjjj)**: for a computer. Searches all of YouTube and changes the sound. Up to 50 phones.
+
+Friends in different places can join too: share the page with its sound over Zoom or Google Meet, and send everyone the room link.
 
 ### The Chrome extension
 

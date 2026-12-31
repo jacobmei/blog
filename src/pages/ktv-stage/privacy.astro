@@ -1,15 +1,12 @@
 ---
-import BaseLayout from "@/layouts/BaseLayout.astro";
-import { Content, frontmatter } from "./_privacy.md";
+import KtvStagePage from "@/components/KtvStagePage.astro";
+import { Content, frontmatter, getHeadings } from "./_privacy.md";
 ---
 
-<BaseLayout title={frontmatter.title} description="天音閣 KTV Stage 擴充功能與手機點歌的隱私權政策。">
-  <article class="article-layout">
-    <div class="article-main">
-      <h1 class="section-title">{frontmatter.title}</h1>
-      <div class="article-prose">
-        <Content />
-      </div>
-    </div>
-  </article>
-</BaseLayout>
+<KtvStagePage
+  title={frontmatter.title}
+  description="天音閣 KTV Stage 擴充功能與手機點歌的隱私權政策。"
+  headings={getHeadings()}
+>
+  <Content />
+</KtvStagePage>

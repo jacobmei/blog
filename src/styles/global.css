@@ -1181,6 +1181,18 @@
     align-items: start;
   }
 
+  /* 沒有目錄欄的單頁：內容置中 */
+  .article-layout:not(:has(> .article-sidebar)) {
+    grid-template-columns: minmax(0, 74ch);
+    justify-content: center;
+  }
+
+  .article-layout:has(> .article-sidebar > .page-nav) {
+    grid-template-columns: minmax(0, 74ch) 240px;
+    gap: 2.6rem;
+    justify-content: center;
+  }
+
   .article-main {
     min-width: 0;
   }
@@ -1265,6 +1277,17 @@
 
   .toc-item-depth-3 {
     padding-left: 0.7rem;
+  }
+
+  .page-nav {
+    max-height: calc(100vh - 6.5rem);
+    overflow-y: auto;
+  }
+
+  .page-nav-sections {
+    margin-top: 0.72rem;
+    border-top: 1px solid #e0c4d0;
+    padding-top: 0.72rem;
   }
 
   .article-pagination {
@@ -2824,6 +2847,26 @@
 
   .article-header>.signature-disclosure {
     margin-top: 0.42rem;
+  }
+
+  .article-layout:has(> .article-sidebar > .page-nav) {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.6rem;
+  }
+
+  .page-nav {
+    max-height: none;
+  }
+
+  .page-nav .toc-list {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 0;
+  }
+
+  .page-nav h2,
+  .page-nav-sections {
+    display: none;
   }
 
   .article-sidebar {

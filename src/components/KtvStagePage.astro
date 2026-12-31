@@ -1,0 +1,60 @@
+---
+import type { MarkdownHeading } from "astro";
+import BaseLayout from "@/layouts/BaseLayout.astro";
+
+interface Props {
+  title: string;
+  description: string;
+  headings: MarkdownHeading[];
+  ogImage?: string;
+}
+
+const { title, description, headings, ogImage } = Astro.props as Props;
+const pages = [
+  { href: "/ktv-stage/", label: "介紹" },
+  { href: "/ktv-stage/support/", label: "支援與常見問題" },
+  { href: "/ktv-stage/privacy/", label: "隱私權政策" }
+];
+const current = Astro.url.pathname.replace(/\/?$/, "/");
+const sections = headings.filter((item) => item.depth === 2 || item.depth === 3);
+---
+
+<BaseLayout title={title} description={description} ogImage={ogImage}>
+  <article class="article-layout">
+    <div class="article-main">
+      <slot name="icon" />
+      <h1 class="section-title">{title}</h1>
+      <div class="article-prose">
+        <slot />
+      </div>
+    </div>
+    <aside class="article-sidebar" aria-label="天音閣目錄">
+      <nav class="toc-card page-nav">
+        <h2>天音閣</h2>
+        <ul class="toc-list">
+          {pages.map((page) => (
+            <li class="toc-item">
+              <a
+                href={page.href}
+                class:list={{ "toc-link-active": page.href === current }}
+                aria-current={page.href === current ? "page" : undefined}
+              >
+                {page.label}
+              </a>
+            </li>
+          ))}
+        </ul>
+        <div class="page-nav-sections">
+          <h2>本頁內容</h2>
+          <ol class="toc-list">
+            {sections.map((item) => (
+              <li class:list={{ "toc-item": true, "toc-item-depth-3": item.depth === 3 }}>
+                <a href={`#${item.slug}`}>{item.text}</a>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </nav>
+    </aside>
+  </article>
+</BaseLayout>

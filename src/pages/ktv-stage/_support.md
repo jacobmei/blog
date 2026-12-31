@@ -68,7 +68,7 @@ Chrome 版只能裝在電腦版 Chrome。想用手機或平板直接放歌，請
 
 ### 只是看 YouTube，影片上也出現天音閣
 
-這是 0.6.0 的問題，從 0.6.1 起修正：沒有待播的歌、也沒開手機點歌時，影片上不會再顯示。0.6.1 通過 Chrome 商店審查後會自動更新，可以在 `chrome://extensions` 查看目前的版本。
+這是 0.6.0 的問題，從 0.6.1 起修正：沒有待播的歌、也沒開手機點歌時，影片上不會再顯示。Chrome 會自動更新，可以在 `chrome://extensions` 查看目前的版本。
 
 0.6.1 以上也可以在側邊面板靠近最下面的地方，關掉「在影片上顯示天音閣」。還沒更新到 0.6.1 時，想先完全關掉，請到 `chrome://extensions` 停用天音閣，再重新整理 YouTube 頁面。
 
@@ -115,7 +115,7 @@ Questions or suggestions: [sitedirector@gmail.com](mailto:sitedirector@gmail.com
 - **Phones, tablets and TVs:** KTV Stage only installs in Chrome on a computer. Phones and tablets need nothing installed: scan the QR code to request songs and use the remote.
 - **Singing on a TV:** connect the computer with HDMI, or mirror a Mac's whole screen with AirPlay, which had almost no delay when we tried it. Do not use the cast button in the YouTube player: the TV then plays by itself, without key changes or messages.
 - **Microphones:** connect them to a speaker, a mixer or the TV, not the computer. A Bluetooth karaoke microphone paired with a Xiaomi TV worked well for us, with only a slight delay. A phone cannot be the microphone.
-- **KTV Stage appears on the video although you only watch YouTube:** fixed from version 0.6.1. Chrome updates by itself once the Chrome Web Store has approved that version. From that version on you can also switch off Show KTV Stage on the Video near the bottom of the side panel. Until then, turn KTV Stage off at `chrome://extensions` and reload YouTube.
+- **KTV Stage appears on the video although you only watch YouTube:** fixed from version 0.6.1. Chrome updates by itself. From that version on you can also switch off Show KTV Stage on the Video near the bottom of the side panel. Until then, turn KTV Stage off at `chrome://extensions` and reload YouTube.
 - **Nothing happens after installing:** reload any YouTube tabs that were already open, then click the KTV Stage icon.
 - **No sound, or the first song does not start:** click once on the video. Chrome only lets a page play sound after someone has clicked there.
 - **It could not connect to the audio:** turn off other sound extensions and reload the page.

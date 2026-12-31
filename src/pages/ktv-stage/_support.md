@@ -20,6 +20,12 @@ title: 天音閣 KTV Stage 支援
 
 到放歌的那台裝置，在影片上按一下播放。瀏覽器要先有人按過，才准網頁播放聲音。
 
+### 可以直接在電視上唱嗎？
+
+電視有瀏覽器就可以。在電視上打開 `ktv.jacobmei.com/sing/`，按「開始唱歌」，再按「開放手機點歌」，之後都用手機點歌就好。我們用小米電視試過可以。
+
+電視沒有內建瀏覽器的話，到電視的應用程式商店找一個來裝。比較舊的電視可能打不開，請改用電腦接電視。
+
 ### 用手機或平板放歌，調不了音量
 
 手機和平板不讓網頁調音量，請用機身的音量鍵。
@@ -40,11 +46,11 @@ title: 天音閣 KTV Stage 支援
 
 ### 手機、平板或電視可以裝嗎？
 
-Chrome 版只能裝在電腦版 Chrome。想用手機或平板直接放歌，請用[網頁版](https://ktv.jacobmei.com/sing/)。手機和平板不用安裝，掃 QR Code 就是點歌機和遙控器，Android、iPhone、iPad 都一樣。
+Chrome 版只能裝在電腦版 Chrome。想用手機、平板或電視直接放歌，請用[網頁版](https://ktv.jacobmei.com/sing/)。手機和平板不用安裝，掃 QR Code 就是點歌機和遙控器，Android、iPhone、iPad 都一樣。
 
 ### 怎麼接到電視上唱？
 
-用 HDMI 線把電腦接上電視最穩。不想接線，用 Mac 的 AirPlay 投放整個螢幕也可以，我們試過，幾乎感覺不到延遲。
+Chrome 版要用電腦接電視。用 HDMI 線把電腦接上電視最穩。不想接線，用 Mac 的 AirPlay 投放整個螢幕也可以，我們試過，幾乎感覺不到延遲。
 
 不要按 YouTube 播放器裡的投放按鈕，那會變成電視自己播，升降 Key 和彈幕都不見了。
 
@@ -110,7 +116,7 @@ YouTube 改版，或要求先同意 Cookie 時，可能會搜尋不到。請先�
 
 Questions or suggestions: [sitedirector@gmail.com](mailto:sitedirector@gmail.com). Please say whether you use the web version or the Chrome extension (and its version), and include your device and browser, a link to the video, and any message you see.
 
-- **Web version:** open [the page](https://ktv.jacobmei.com/sing/) and sing, nothing to install. If a song is not in the list, paste its YouTube link. If nothing plays, press play once on the device that plays the songs. On a phone or tablet, use its volume buttons. A room takes up to 8 phones and ends after 6 hours; then open a new one. The number of rooms each day is limited, but you can always choose songs on the device that plays them. The answers below are about the Chrome extension.
+- **Web version:** open [the page](https://ktv.jacobmei.com/sing/) and sing, nothing to install. If a song is not in the list, paste its YouTube link. If nothing plays, press play once on the device that plays the songs. On a phone or tablet, use its volume buttons. A TV with a web browser can play the songs too; it worked on our Xiaomi TV. A room takes up to 8 phones and ends after 6 hours; then open a new one. The number of rooms each day is limited, but you can always choose songs on the device that plays them. The answers below are about the Chrome extension.
 - **"This extension is not trusted by Enhanced Safe Browsing":** Chrome shows this to people who turned on Enhanced protection. KTV Stage is new, and Google generally takes a few months to trust a new developer. Check that you are installing from the [Chrome Web Store](https://chromewebstore.google.com/detail/cnlgelimdpfefhnnbipjijeleblicjjj), then choose Continue to install.
 - **Phones, tablets and TVs:** KTV Stage only installs in Chrome on a computer. Phones and tablets need nothing installed: scan the QR code to request songs and use the remote.
 - **Singing on a TV:** connect the computer with HDMI, or mirror a Mac's whole screen with AirPlay, which had almost no delay when we tried it. Do not use the cast button in the YouTube player: the TV then plays by itself, without key changes or messages.

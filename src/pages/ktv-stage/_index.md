@@ -9,20 +9,20 @@ title: 天音閣 KTV Stage
 ## 選一個版本開始
 
 <div class="ktv-versions">
-<a class="ktv-web" href="https://ktv.jacobmei.com/sing/"><strong>網頁版</strong><span>不用安裝，打開就唱。電腦、手機、平板都能放歌。</span><b>打開網頁版</b></a>
+<a class="ktv-web" href="https://ktv.jacobmei.com/sing/"><strong>網頁版</strong><span>不用安裝，打開就唱。電腦、手機、平板，還有能上網的電視都能放歌。</span><b>打開網頁版</b></a>
 <a class="ktv-chrome" href="https://chromewebstore.google.com/detail/cnlgelimdpfefhnnbipjijeleblicjjj"><strong>Chrome 版</strong><span>裝在電腦上。能升降 Key、調小原唱，搜尋整個 YouTube。</span><b>安裝 Chrome 版</b></a>
 </div>
 
 不確定選哪個，就先開網頁版唱一首。
 
-|                                  | 網頁版                                  | Chrome 版                |
-| -------------------------------- | --------------------------------------- | ------------------------ |
-| **適合**                         | 馬上想唱、聚會臨時開唱                  | 常常唱、想調成自己的 Key |
-| **安裝**                         | 不用，打開網頁就唱                      | 電腦版 Chrome 裝擴充功能 |
-| **用什麼放歌**                   | 電腦、iPhone、iPad 或其他能開網頁的平板 | 電腦（Mac 或 Windows）   |
-| **找歌**                         | 內建熱門歌單，也能貼 YouTube 連結       | 搜尋整個 YouTube         |
-| **手機點歌、彈幕、評分**         | 有，最多 8 台                           | 有，最多 50 台           |
-| **升降 Key、調小原唱、情境模式** | 沒有                                    | 有                       |
+|                                  | 網頁版                             | Chrome 版                |
+| -------------------------------- | ---------------------------------- | ------------------------ |
+| **適合**                         | 馬上想唱、聚會臨時開唱             | 常常唱、想調成自己的 Key |
+| **安裝**                         | 不用，打開網頁就唱                 | 電腦版 Chrome 裝擴充功能 |
+| **用什麼放歌**                   | 電腦、手機、平板，或有瀏覽器的電視 | 電腦（Mac 或 Windows）   |
+| **找歌**                         | 內建熱門歌單，也能貼 YouTube 連結  | 搜尋整個 YouTube         |
+| **手機點歌、彈幕、評分**         | 有，最多 8 台                      | 有，最多 50 台           |
+| **升降 Key、調小原唱、情境模式** | 沒有                               | 有                       |
 
 ![一家人在客廳對著電視唱歌，電視上有點歌的 QR Code](/images/ktv-stage-v2-1-living-room.jpg)
 
@@ -44,6 +44,8 @@ title: 天音閣 KTV Stage
 按「開始唱歌」，從熱門歌單挑一首，或貼上 YouTube 連結。歌單有國語、台語、經典老歌、對唱、兒歌和敬拜詩歌，都是在 YouTube 上能播的影片。
 
 ![網頁版：左邊放歌和待播清單，右邊是點歌的 QR Code 和大家的留言](/images/ktv-stage-web.jpg)
+
+電視有瀏覽器的話，直接在電視上打開網頁，大家用手機點歌，連電腦都不用。
 
 手機點歌的房間開 6 小時後會自動結束，再開一間就能繼續。一個人唱不用開房間，沒有時間限制。
 
@@ -107,7 +109,7 @@ title: 天音閣 KTV Stage
 
 **KTV Stage: your living room is the karaoke bar.** One screen plays the songs, and everyone requests them by scanning a QR code with their phone. Free, with no app and no account needed. There are two versions:
 
-- **[Web version](https://ktv.jacobmei.com/sing/)** (in Chinese): nothing to install. Works on computers, phones and tablets. Choose from a list of popular songs or paste a YouTube link. Phone requests, messages and ratings for up to 8 phones. No key change or Guide Vocal.
+- **[Web version](https://ktv.jacobmei.com/sing/)** (in Chinese): nothing to install. Works on computers, phones, tablets and TVs with a web browser. Choose from a list of popular songs or paste a YouTube link. Phone requests, messages and ratings for up to 8 phones. No key change or Guide Vocal.
 - **[Chrome extension](https://chromewebstore.google.com/detail/cnlgelimdpfefhnnbipjijeleblicjjj)**: for a computer. Searches all of YouTube and changes the sound. Up to 50 phones.
 
 ### The Chrome extension

@@ -12,9 +12,21 @@ title: 天音閣 KTV Stage 支援
 
 開啟 Chrome「強化防護」的人會看到這個提醒。天音閣剛上架，Google 通常要幾個月才會把新的開發人員列入信任名單。確認是從 [Chrome 線上應用程式商店](https://chromewebstore.google.com/detail/cnlgelimdpfefhnnbipjijeleblicjjj)安裝後，按「繼續安裝」即可。
 
-### 可以裝在手機、iPad 或平板上嗎？
+### 可以裝在 Android、iPhone 或平板上嗎？
 
-不行，播放要用電腦版 Chrome。手機和平板可以掃 QR Code 點歌和遙控。我們實際用 iPad 測過，Safari 不讓其他程式調整 YouTube 的聲音，所以目前沒辦法做播放版。
+不行，天音閣要裝在電腦版 Chrome（Mac 或 Windows）。手機和平板不用裝任何東西，掃 QR Code 就能點歌和遙控。
+
+- **Android**：手機和平板上的 Chrome 不能安裝擴充功能。
+- **iPad**：我們實際測過，Safari 不讓其他程式調整 YouTube 的聲音，所以目前沒辦法做播放版。
+
+### 可以裝在 Android TV 或智慧電視上嗎？
+
+不行，電視上的 YouTube App 不能加裝擴充功能。請用電腦播放，把電視當成大螢幕：
+
+- **HDMI 線**：畫面和聲音最穩定，建議用這個方式。
+- **AirPlay**：Mac 可以把整個螢幕投放到支援 AirPlay 的電視。我們試過，感覺不出明顯延遲，實際情況會因電視和 Wi-Fi 而不同。
+
+請不要用 YouTube 播放器裡的投放按鈕。那樣會變成電視自己播放影片，升降 Key、彈幕和 QR Code 都不會出現。
 
 ### 手機可以當麥克風嗎？
 
@@ -77,7 +89,8 @@ YouTube 改版，或要求先同意 Cookie 時，可能會搜尋不到。請先�
 Questions or suggestions: [sitedirector@gmail.com](mailto:sitedirector@gmail.com). Please include your system (Mac or Windows), your Chrome and KTV Stage versions, a link to the video, and any message you see.
 
 - **"This extension is not trusted by Enhanced Safe Browsing":** Chrome shows this to people who turned on Enhanced protection. KTV Stage is new, and Google generally takes a few months to trust a new developer. Check that you are installing from the [Chrome Web Store](https://chromewebstore.google.com/detail/cnlgelimdpfefhnnbipjijeleblicjjj), then choose Continue to install.
-- **Phones, iPads and tablets:** they are for requests and the remote. Songs play in Chrome on a computer. We tested on an iPad: Safari does not let other programs change the sound of YouTube, so there is no version that plays there.
+- **Android, iPhone and tablets:** KTV Stage installs in Chrome on a computer (Mac or Windows). Phones and tablets need nothing installed: scan the QR code to request songs and use the remote. Chrome on Android phones and tablets cannot install extensions. We also tested on an iPad: Safari does not let other programs change the sound of YouTube, so there is no version that plays there.
+- **Android TV and smart TVs:** the YouTube app on a TV cannot run extensions. Play from a computer and use the TV as the screen. HDMI is the most reliable. Mirroring a Mac's screen with AirPlay also worked in our test with no noticeable delay, though this depends on the TV and Wi-Fi. Do not use the cast button in the YouTube player: the TV then plays the video by itself, without key changes, messages or the QR code.
 - **Using a phone as a microphone:** not possible; the sound would arrive late. Connect microphones to a speaker or mixer.
 - **KTV Stage appears on the video although you only watch YouTube:** fixed from version 0.6.1. Chrome updates by itself once the Chrome Web Store has approved that version. From that version on you can also switch off Show KTV Stage on the Video near the bottom of the side panel. Until then, turn KTV Stage off at `chrome://extensions` and reload YouTube.
 - **Nothing happens after installing:** reload any YouTube tabs that were already open, then click the KTV Stage icon.

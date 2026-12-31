@@ -58,3 +58,42 @@ const sections = headings.filter((item) => item.depth === 2 || item.depth === 3)
     </aside>
   </article>
 </BaseLayout>
+
+<style is:global>
+  .ktv-versions {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px;
+    margin: 20px 0;
+  }
+  .article-prose .ktv-versions a {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 20px;
+    border-radius: 16px;
+    color: #fff;
+    text-decoration: none;
+  }
+  .article-prose .ktv-versions .ktv-web {
+    background: #155366;
+  }
+  .article-prose .ktv-versions .ktv-chrome {
+    background: #43276a;
+  }
+  .ktv-versions strong {
+    font-size: 1.5rem;
+    color: #ffbe5c;
+  }
+  .ktv-versions span {
+    flex: 1;
+    line-height: 1.6;
+  }
+  .ktv-versions b {
+    padding: 10px;
+    border-radius: 10px;
+    background: #ffbe5c;
+    color: #24140a;
+    text-align: center;
+  }
+</style>

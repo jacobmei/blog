@@ -4,26 +4,52 @@ title: 天音閣 KTV Stage
 
 **在 YouTube 上唱歌：自己唱，或把客廳變成 KTV 包廂。** [English](#english)
 
-天音閣是免費的 Chrome 擴充功能。電腦接上電視放歌，大家拿手機掃 QR Code 就能點歌，手機不用裝 App。升降 Key、把原唱調小，換你當主唱。不用帳號，一個人練唱也好用。
+一台放歌，大家拿手機掃 QR Code 就能點歌、送彈幕、打分數。免費，不用註冊，手機也不用裝 App。
 
-**[到 Chrome 線上應用程式商店安裝](https://chromewebstore.google.com/detail/cnlgelimdpfefhnnbipjijeleblicjjj)**
+## 選一個版本開始
+
+<div class="ktv-versions">
+<a class="ktv-web" href="https://ktv.jacobmei.com/sing/"><strong>網頁版</strong><span>不用安裝，打開就唱。電腦和 iPhone 都能放歌。</span><b>打開網頁版</b></a>
+<a class="ktv-chrome" href="https://chromewebstore.google.com/detail/cnlgelimdpfefhnnbipjijeleblicjjj"><strong>Chrome 版</strong><span>裝在電腦上。能升降 Key、調小原唱，搜尋整個 YouTube。</span><b>安裝 Chrome 版</b></a>
+</div>
+
+不確定選哪個，就先開網頁版唱一首。
+
+|                                  | 網頁版                                | Chrome 版                |
+| -------------------------------- | ------------------------------------- | ------------------------ |
+| **適合**                         | 馬上想唱、聚會臨時開唱                | 常常唱、想調成自己的 Key |
+| **安裝**                         | 不用，打開網頁就唱                    | 電腦版 Chrome 裝擴充功能 |
+| **用什麼放歌**                   | 電腦、iPhone                          | 電腦（Mac 或 Windows）   |
+| **找歌**                         | 內建歌庫三百多首，也能貼 YouTube 連結 | 搜尋整個 YouTube         |
+| **手機點歌、彈幕、評分**         | 有，最多 8 台                         | 有，最多 50 台           |
+| **升降 Key、調小原唱、情境模式** | 沒有                                  | 有                       |
 
 ![一家人在客廳對著電視唱歌，電視上有點歌的 QR Code](/images/ktv-stage-v2-1-living-room.jpg)
 
 ## 和家人朋友一起唱
 
-按「開啟手機點歌」，客人用手機掃 QR Code 就能加入，用 Wi-Fi 或行動網路都可以。
+兩個版本都有。開放手機點歌後，客人用手機掃 QR Code 就能加入，用 Wi-Fi 或行動網路都可以。
 
-- **點歌和遙控**：每個人用自己的手機點歌、插播、升降 Key、切歌。
-- **掌聲和彈幕**：從手機送出，直接飛上影片。
-- **大家評分**：唱完給星星，影片上公布成績，還有評分排行。由在場的人評分，不是機器評分。
+- **點歌和遙控**：每個人用自己的手機點歌、插播、切歌。Chrome 版還能升降 Key。
+- **掌聲和彈幕**：從手機送出。Chrome 版直接飛上影片，網頁版顯示在影片旁邊，像聊天室一樣。
+- **大家評分**：唱完給星星，當場公布成績，還有評分排行。由在場的人評分，不是機器評分。
 - **公平輪流**：有別人點歌時，同一個人不會一直連唱。全家共用一支手機也能一直點。
 
 內容加密後才傳送，我們看不到你們的歌單。一個人唱不用開啟，也不會連到我們的伺服器。
 
 ![掌聲、愛心和彈幕飛上影片，中間是評分成績，旁邊是手機遙控畫面](/images/ktv-stage-v2-2-party.jpg)
 
-## 調成適合你的聲音
+## 網頁版：打開就唱
+
+按「開始唱歌」，從歌庫挑一首，或貼上 YouTube 連結。歌庫有國語、台語、經典老歌、對唱、兒歌和敬拜詩歌，都是在 YouTube 上能播的影片。
+
+![網頁版：左邊放歌和待播清單，右邊是點歌的 QR Code 和大家的留言](/images/ktv-stage-web.jpg)
+
+手機點歌的房間開 6 小時後會自動結束，再開一間就能繼續。一個人唱不用開房間，沒有時間限制。
+
+**[打開網頁版](https://ktv.jacobmei.com/sing/)**
+
+## Chrome 版：調成適合你的聲音
 
 - **升降 Key**：−6 到 +6 半音，速度不變。
 - **導唱音量**：把原唱調小，自己當主唱。
@@ -33,7 +59,7 @@ title: 天音閣 KTV Stage
 
 ![升降 Key、速度、導唱音量和情境模式](/images/ktv-stage-v2-3-sound.jpg)
 
-## 找歌、排歌
+## Chrome 版：找歌、排歌
 
 輸入歌名或歌手搜尋，也可以貼 YouTube 連結。加入清單、插播、調整順序，唱完自動接下一首。
 
@@ -45,15 +71,28 @@ title: 天音閣 KTV Stage
 
 ![在影片上直接升降 Key、調整導唱音量和切歌](/images/ktv-stage-v2-5-controls.jpg)
 
+**[安裝 Chrome 版](https://chromewebstore.google.com/detail/cnlgelimdpfefhnnbipjijeleblicjjj)**
+
 ## 使用前請了解
 
-- 要裝在電腦上（Mac 或 Windows，Chrome 116 以上）。手機和平板用來點歌和遙控，不能單獨播放。
+**兩個版本都一樣**
+
 - 麥克風接喇叭、混音器或電視，不用接電腦。
-- 導唱音量不是 AI 人聲分離，效果依歌曲而不同。想要乾淨的伴奏，請直接選伴奏版影片。
-- 不會下載影片或聲音，不會阻擋廣告，也不會自動略過廣告。
-- 搜尋依賴 YouTube 的網頁，YouTube 改版時可能暫時失效，這時仍然可以貼連結。
-- 手機點歌需要網路。使用的人太多時可能暫停到隔天，搜尋和唱歌不受影響。
+- 不會下載影片或聲音，也不會阻擋廣告。
+- 手機點歌需要網路。使用的人太多時可能暫停到隔天，自己唱歌不受影響。
 - 目前沒有歌詞功能。
+
+**網頁版**
+
+- 用 iPhone 放歌時，音量要用機身的按鍵調。鎖上螢幕歌會停，回來按「繼續」就能接著唱。
+- 歌曲用 YouTube 的播放器播放，可能會有廣告。影片下架或不開放嵌入時，請換一支。
+
+**Chrome 版**
+
+- 要裝在電腦上（Mac 或 Windows，Chrome 116 以上）。手機和平板用來點歌和遙控。
+- 導唱音量不是 AI 人聲分離，效果依歌曲而不同。想要乾淨的伴奏，請直接選伴奏版影片。
+- 不會自動略過廣告。
+- 搜尋依賴 YouTube 的網頁，YouTube 改版時可能暫時失效，這時仍然可以貼連結。
 
 ## 更多資訊
 
@@ -66,7 +105,12 @@ title: 天音閣 KTV Stage
 
 ## English
 
-**KTV Stage: your living room is the karaoke bar.** A free Chrome extension for singing on YouTube. The computer plays the songs, and everyone requests them by scanning a QR code with their phone. No app and no account needed.
+**KTV Stage: your living room is the karaoke bar.** One screen plays the songs, and everyone requests them by scanning a QR code with their phone. Free, with no app and no account needed. There are two versions:
+
+- **[Web version](https://ktv.jacobmei.com/sing/)** (in Chinese): nothing to install. Choose from a list of over 300 songs or paste a YouTube link. Phone requests, messages and ratings for up to 8 phones. No key change or Guide Vocal.
+- **[Chrome extension](https://chromewebstore.google.com/detail/cnlgelimdpfefhnnbipjijeleblicjjj)**: for a computer. Searches all of YouTube and changes the sound. Up to 50 phones.
+
+### The Chrome extension
 
 - Phone requests: request songs and use the remote, on Wi-Fi or mobile data. Messages are end-to-end encrypted
 - Applause and short messages fly onto the video, and everyone rates each song (people give the scores, not a machine)
@@ -76,9 +120,7 @@ title: 天音閣 KTV Stage
 - Settings are remembered for each song
 - Controls on the video, in fullscreen too
 
-**[Install from the Chrome Web Store](https://chromewebstore.google.com/detail/cnlgelimdpfefhnnbipjijeleblicjjj)**
-
-It runs on a computer (Mac or Windows, Chrome 116 or later); phones and tablets are for requests and the remote. Guide Vocal is not AI vocal separation, so results vary by song. KTV Stage does not download video or audio, does not block ads and never skips them by itself. There are no lyrics.
+The extension runs on a computer (Mac or Windows, Chrome 116 or later); phones and tablets are for requests and the remote. Guide Vocal is not AI vocal separation, so results vary by song. KTV Stage does not download video or audio, does not block ads and never skips them by itself. There are no lyrics.
 
 [Support](/ktv-stage/support/#english) · [Privacy policy](/ktv-stage/privacy/#english-summary)
 

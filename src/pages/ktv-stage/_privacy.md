@@ -4,11 +4,13 @@ title: 天音閣 KTV Stage 隱私權政策
 
 # 天音閣 KTV Stage 隱私權政策
 
-最後更新：2026 年 12 月 29 日　適用版本：0.6.0 以上　[English summary](#english-summary)
+最後更新：2026 年 12 月 31 日　適用：Chrome 版 0.6.0 以上、網頁版　[English summary](#english-summary)
 
 **自己唱歌時，天音閣不會把任何資料傳給開發者。** 不用註冊帳號，也沒有分析、廣告或追蹤程式。
 
 只有你按下「開啟手機點歌」之後，資料才會經過我們的轉送伺服器。內容先加密才送出，我們看不到歌單、暱稱和彈幕，詳見[手機點歌](#手機點歌選用)。
+
+天音閣有 Chrome 版（擴充功能）和網頁版（`ktv.jacobmei.com/sing/`）。以下先說明 Chrome 版，網頁版不同的地方寫在[網頁版](#網頁版)。
 
 ## 存在你電腦上的資料
 
@@ -51,9 +53,21 @@ title: 天音閣 KTV Stage 隱私權政策
 
 點歌頁會在手機的瀏覽器裡記住暱稱、房間、搜尋選項、介面語言和一組隨機代碼（用來認出自己點的歌和評過的歌，以及計算公平輪流的次數）。清除瀏覽器的網站資料就會刪除。手機也會直接向 YouTube 取得縮圖，貼上連結時還會查詢歌名。
 
+## 網頁版
+
+網頁版不用安裝，也不用註冊。打開網頁時，會連到我們放在 Cloudflare 的網站和 YouTube。
+
+- **播放**：影片用 YouTube 的嵌入播放器播放，適用 [YouTube 服務條款](https://www.youtube.com/t/terms)和 [Google 隱私權政策](https://policies.google.com/privacy)。YouTube 會看到你的 IP 位址，也可能在瀏覽器裡存放 Cookie 等資料。
+- **找歌**：歌庫隨網頁一起下載，在你的裝置上搜尋，你輸入的文字不會傳給我們，也不會傳給 YouTube。貼上連結時會向 YouTube 查詢歌名。
+- **存在瀏覽器裡的資料**：待播清單、播畢清單、點歌的暱稱、評分排行和房間密鑰，只存在那個分頁，關掉分頁就會刪除。
+- **手機點歌**：按下「開放手機點歌」才會連到轉送伺服器。內容一樣先加密，我們看不到。
+- **房間**：伺服器只儲存確認主控身分的雜湊值和結束時間。按「結束房間」立刻刪除，沒有按的話，開房 6 小時後自動結束並刪除。我們另外記錄當天總共開了幾間房，只有數字，用來控制用量。
+
+我們不記錄你唱什麼、搜尋什麼，網頁上也沒有我們的分析或廣告程式。
+
 ## 天音閣不做的事
 
-- 不讀取 YouTube 以外的網頁。
+- 擴充功能不讀取 YouTube 以外的網頁。
 - 不使用麥克風，不錄音，也不下載影片或聲音。
 - 不販售資料，也不把資料用於廣告、信用評估或和唱歌無關的用途。
 
@@ -61,7 +75,7 @@ title: 天音閣 KTV Stage 隱私權政策
 
 ## 介紹網站
 
-天音閣的介紹、支援和隱私權頁面放在 `jacobmei.com`，這個網站用 Cloudflare Web Analytics 統計瀏覽量，不使用 Cookie。擴充功能和手機點歌頁沒有這類程式。
+天音閣的介紹、支援和隱私權頁面放在 `jacobmei.com`，這個網站用 Cloudflare Web Analytics 統計瀏覽量，不使用 Cookie。擴充功能、網頁版和手機點歌頁沒有這類程式。
 
 ## 變更和聯絡方式
 
@@ -75,7 +89,7 @@ title: 天音閣 KTV Stage 隱私權政策
 
 ## English summary
 
-Last updated: December 29, 2026. Applies to version 0.6.0 and later.
+Last updated: December 31, 2026. Applies to the Chrome extension from version 0.6.0 and to the web version.
 
 **When you sing by yourself, KTV Stage (天音閣 KTV Stage) sends nothing to its developer.** There is no account, analytics, advertising or tracking. Only after you press Turn On Phone Requests does data pass through our relay server, and it is encrypted first, so we cannot see songs, nicknames or messages.
 
@@ -85,7 +99,8 @@ Last updated: December 29, 2026. Applies to version 0.6.0 and later.
 - **What the relay server does process:** IP addresses, connection times, and the size and number of messages. IP addresses are used to connect and to limit excessive connections; we do not record them. Cloudflare also processes this data to provide its service, see [Cloudflare's privacy policy](https://www.cloudflare.com/privacypolicy/). For each room only a hash that identifies the host and a deletion time are stored. They are deleted at once when the room is closed or replaced, otherwise 12 hours after the computer goes offline. Messages are not kept. When you turn phone requests on, the extension also reads a short notice (such as news of an outage) from `ktv.jacobmei.com`, without sending anything about you.
 - **Room key:** kept in Chrome until you turn phone requests off or close Chrome.
 - **Stored in the phone's browser:** nickname, room, search option, interface language and a random code that recognises your own requests and ratings and is used for Fair Rotation. Clearing the browser's site data deletes it. Phones also load thumbnails directly from YouTube, and look up the title when you paste a link.
-- **Our website:** the pages about KTV Stage on `jacobmei.com` use Cloudflare Web Analytics to count visits, without cookies. The extension and the phone page have no such script.
+- **Web version (`ktv.jacobmei.com/sing/`):** nothing to install and no account. Videos play in YouTube's embedded player, under the [YouTube Terms of Service](https://www.youtube.com/t/terms) and [Google's privacy policy](https://policies.google.com/privacy); YouTube sees your IP address and may keep cookies or similar data in the browser. The song list comes with the page and is searched on your device, so what you type is sent to nobody; pasting a link looks up its title on YouTube. The waiting list, history, nicknames, leaderboard and room key stay in that browser tab and are gone when it is closed. The relay is used only after you open a room, with the same encryption. It stores a hash that identifies the host and an end time, deleted when you end the room or after 6 hours, and counts how many rooms are opened each day, as a number only. We do not record what you sing or search for.
+- **Our website:** the pages about KTV Stage on `jacobmei.com` use Cloudflare Web Analytics to count visits, without cookies. The extension, the web version and the phone page have no such script.
 - **Never:** reading websites other than YouTube, using the microphone, recording, downloading video or audio, selling data, or using it for advertising, credit checks or anything unrelated to singing.
 
 Use of information received from Chrome APIs adheres to the [Chrome Web Store User Data Policy](https://developer.chrome.com/docs/webstore/program-policies/user-data-faq), including the Limited Use requirements.

@@ -26,6 +26,16 @@ title: 天音閣 KTV Stage 支援
 
 電視沒有內建瀏覽器的話，到電視的應用程式商店找一個來裝。比較舊的電視可能打不開，請改用電腦接電視。
 
+### 朋友在不同地方，可以一起唱嗎？
+
+可以。用 Zoom 或 Google Meet 開視訊，一個人在電腦上打開天音閣並分享畫面，再把房間連結傳給大家。不管人在哪裡，都能用自己的手機點歌、送彈幕、打分數。
+
+聲音經過網路會慢一點，這樣做會比較順：
+
+- **輪流唱，不要合唱**：一個人唱，其他人送掌聲和彈幕。兩個人同時唱會對不齊。
+- **分享時記得開聲音**：Zoom 要勾選分享聲音，Google Meet 要分享「分頁」並開啟分頁音訊，不然大家只看得到畫面。
+- **唱的人戴耳機，並關掉降噪**：歌聲才不會被當成雜音消掉。
+
 ### 用手機或平板放歌，調不了音量
 
 手機和平板不讓網頁調音量，請用機身的音量鍵。
@@ -116,7 +126,7 @@ YouTube 改版，或要求先同意 Cookie 時，可能會搜尋不到。請先�
 
 Questions or suggestions: [sitedirector@gmail.com](mailto:sitedirector@gmail.com). Please say whether you use the web version or the Chrome extension (and its version), and include your device and browser, a link to the video, and any message you see.
 
-- **Web version:** open [the page](https://ktv.jacobmei.com/sing/) and sing, nothing to install. If a song is not in the list, paste its YouTube link. If nothing plays, press play once on the device that plays the songs. On a phone or tablet, use its volume buttons. A TV with a web browser can play the songs too; it worked on our Xiaomi TV. A room takes up to 8 phones and ends after 6 hours; then open a new one. The number of rooms each day is limited, but you can always choose songs on the device that plays them. The answers below are about the Chrome extension.
+- **Web version:** open [the page](https://ktv.jacobmei.com/sing/) and sing, nothing to install. If a song is not in the list, paste its YouTube link. If nothing plays, press play once on the device that plays the songs. On a phone or tablet, use its volume buttons. A TV with a web browser can play the songs too; it worked on our Xiaomi TV. Friends in different places can join over Zoom or Google Meet: one person shares the page with its sound and sends everyone the room link. Take turns, because sound arrives a little late. A room takes up to 8 phones and ends after 6 hours; then open a new one. The number of rooms each day is limited, but you can always choose songs on the device that plays them. The answers below are about the Chrome extension.
 - **"This extension is not trusted by Enhanced Safe Browsing":** Chrome shows this to people who turned on Enhanced protection. KTV Stage is new, and Google generally takes a few months to trust a new developer. Check that you are installing from the [Chrome Web Store](https://chromewebstore.google.com/detail/cnlgelimdpfefhnnbipjijeleblicjjj), then choose Continue to install.
 - **Phones, tablets and TVs:** KTV Stage only installs in Chrome on a computer. Phones and tablets need nothing installed: scan the QR code to request songs and use the remote.
 - **Singing on a TV:** connect the computer with HDMI, or mirror a Mac's whole screen with AirPlay, which had almost no delay when we tried it. Do not use the cast button in the YouTube player: the TV then plays by itself, without key changes or messages.

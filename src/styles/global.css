@@ -2672,7 +2672,7 @@
   .site-nav-wrap {
     margin-left: 0;
     width: 100%;
-    justify-content: center;
+    justify-content: safe center;
     gap: 0.42rem;
     flex-wrap: nowrap;
     overflow-x: auto;
@@ -3169,4 +3169,24 @@
   text-decoration: underline;
   text-underline-offset: 2px;
   text-decoration-color: color-mix(in oklab, var(--color-muted) 30%, transparent);
+}
+
+/* 五個選單項目加「加我好友」，在一般手機寬度要放得下 */
+@media (max-width: 420px) {
+  .site-nav-wrap,
+  .nav-list {
+    gap: 0.25rem;
+  }
+
+  .nav-link {
+    padding-inline: 0.45rem;
+  }
+
+  .nav-social-divider {
+    display: none;
+  }
+
+  .nav-social-toggle {
+    padding-inline: 0.5rem;
+  }
 }

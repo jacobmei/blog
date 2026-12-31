@@ -1,0 +1,84 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import FeaturedWork from "@/components/FeaturedWork.astro";
+import { workGroups } from "@/data/works";
+import { withBase } from "@/utils/paths";
+---
+
+<BaseLayout
+  title="程式作品"
+  description="小梅子（Jacob Mei）做的程式：家庭 KTV 天音閣、手繪地圖路小繪、文件轉檔、家庭健康紀錄、Obsidian 插件、AI 工具與中文搜尋。"
+>
+  <h1 class="section-title">程式作品</h1>
+  <p class="works-intro">自己需要，也希望別人用得到的小工具。中文優先，資料盡量留在你自己手上。</p>
+  <FeaturedWork />
+  {
+    workGroups.map((group) => (
+      <section>
+        <h2 class="works-group">{group.title}</h2>
+        <ul class="works-list">
+          {group.works.map((work) => (
+            <li>
+              <a href={work.url} target="_blank" rel="noopener noreferrer">
+                <strong>{work.name}</strong>
+                <span>{work.what}</span>
+                <small>{work.action} ↗</small>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))
+  }
+  <p class="works-more">
+    這一頁除了天音閣，都是開源專案。版本更新和詳細介紹，請看<a href={withBase("blog/2026/0726-osslab/")}>開源專案總覽</a>。
+  </p>
+</BaseLayout>
+
+<style>
+  .works-intro {
+    margin: 0 0 1.2rem;
+    color: var(--color-muted);
+  }
+  .works-group {
+    margin: 2rem 0 0.8rem;
+    font-size: 1.25rem;
+  }
+  .works-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
+    gap: 0.9rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .works-list a {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    height: 100%;
+    padding: 1.1rem;
+    border: 1px solid var(--color-border-subtle);
+    border-radius: var(--radius-lg);
+    background: var(--color-surface-elevated);
+    color: var(--color-ink);
+    text-decoration: none;
+  }
+  .works-list a:hover {
+    border-color: var(--color-focus-ring);
+  }
+  .works-list span {
+    flex: 1;
+    line-height: 1.6;
+  }
+  .works-list small {
+    color: var(--color-accent);
+    font-weight: 600;
+  }
+  .works-more {
+    margin: 2rem 0 0;
+  }
+  .works-more a {
+    color: var(--color-accent);
+  }
+</style>

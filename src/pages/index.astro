@@ -1,6 +1,7 @@
 ---
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import PostCard from "@/components/PostCard.astro";
+import FeaturedWork from "@/components/FeaturedWork.astro";
 import { getBlogPosts, getDisplayDate } from "@/utils/blog";
 import { withBase } from "@/utils/paths";
 import mottos from "@/data/motto.json";
@@ -55,6 +56,9 @@ const randomMotto = mottos[todaySeed % mottos.length];
       <span id="continue-reading-meta">進度 0%</span>
     </a>
   </aside>
+
+  <FeaturedWork />
+  <p class="home-all-link" style="margin-top:0.7rem;"><a href={withBase("works/")}>看全部程式作品 -></a></p>
 
   <div class="home-section-head">
     <h2 class="section-title">最新文章</h2>

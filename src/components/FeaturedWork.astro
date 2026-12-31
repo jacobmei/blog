@@ -1,0 +1,61 @@
+---
+import { featuredWork } from "@/data/works";
+import { withBase } from "@/utils/paths";
+---
+
+<section class="featured-work" aria-label="作品：天音閣">
+  <img src={withBase(featuredWork.icon)} alt="" width="72" height="72" />
+  <div class="featured-work-text">
+    <h2>{featuredWork.name}</h2>
+    <p>{featuredWork.what}</p>
+  </div>
+  <a class="featured-work-go" href={withBase(featuredWork.url)}>來唱歌</a>
+</section>
+
+<style>
+  .featured-work {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    gap: 1.1rem;
+    align-items: center;
+    padding: 1.2rem 1.4rem;
+    border-radius: 1.2rem;
+    background: linear-gradient(110deg, #155366, #43276a);
+    color: #fff;
+  }
+  .featured-work img {
+    display: block;
+    border-radius: 1rem;
+  }
+  .featured-work h2 {
+    margin: 0;
+    font-size: 1.45rem;
+    color: #ffbe5c;
+  }
+  .featured-work p {
+    margin: 0.25rem 0 0;
+    line-height: 1.6;
+  }
+  .featured-work-go {
+    padding: 0.7rem 1.5rem;
+    border-radius: 999px;
+    background: #ffbe5c;
+    color: #24140a;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .featured-work-go:hover {
+    background: #ffd08a;
+  }
+  @media (max-width: 640px) {
+    .featured-work {
+      grid-template-columns: auto minmax(0, 1fr);
+      padding: 1.1rem;
+    }
+    .featured-work-go {
+      grid-column: 1 / -1;
+    }
+  }
+</style>

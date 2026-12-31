@@ -22,6 +22,7 @@ export const GET: APIRoute = async ({ site, url }) => {
     "",
     "## Key URLs",
     `- [Home](${base}${withBase("")})`,
+    `- [Works](${base}${withBase("works/")})`,
     `- [Blog Archives](${base}${withBase("blog/")})`,
     `- [Categories & Tags](${base}${withBase("tags/")})`,
     `- [Search](${base}${withBase("search/")})`,

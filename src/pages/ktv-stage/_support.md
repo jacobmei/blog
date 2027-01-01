@@ -94,7 +94,17 @@ Chrome 版要用電腦接電視。用 HDMI 線把電腦接上電視最穩。不�
 
 ### 導唱音量調到最小，還是聽得到原唱
 
-導唱音量是減弱左右聲道中央的聲音，不是 AI 人聲分離，和聲與殘響會留下一些。想要乾淨的伴奏，請選 KTV 伴奏版影片。
+請打開導唱音量下面的「AI 去人聲」（0.7.0 版起），原唱可以一路調到 0%。
+
+沒有打開時，導唱音量只是減弱左右聲道中央的聲音，和聲與殘響會留下一些。電腦跑不動 AI 的話，請選 KTV 伴奏版影片。
+
+### 打開 AI 去人聲後，要等幾秒才有聲音
+
+這是正常的。電腦要先聽到後面幾秒，才算得出人聲，所以每首歌開始、拖拉進度後，要等 3 到 8 秒，畫面上會倒數。聲音和畫面會一起等，唱的時候是對得上的。
+
+### 顯示「這台電腦跑不動 AI」
+
+先關掉其他很忙的程式或分頁，筆電請接上電源，再打開一次。還是不行，就是電腦速度不夠。2019 年的 6 核心 iMac 可以用。唱歌時風扇轉起來是正常的。
 
 ### 搜尋暫時不能用
 
@@ -136,7 +146,7 @@ Questions or suggestions: [sitedirector@gmail.com](mailto:sitedirector@gmail.com
 - **No sound, or the first song does not start:** click once on the video. Chrome only lets a page play sound after someone has clicked there.
 - **It could not connect to the audio:** turn off other sound extensions and reload the page.
 - **The sound is muffled:** Love Song and Nostalgic have less treble, and each song remembers its settings. Choose Original, or press Hear Original.
-- **The singer is still audible:** Guide Vocal is not AI vocal separation. For a clean backing track, pick a karaoke version.
+- **The singer is still audible:** switch on AI Vocal Remover below Guide Vocal (from version 0.7.0). Without it the singer is only turned down. Sound and picture need 3 to 8 seconds to get ready, with a countdown. If your computer is too slow for it, pick a karaoke version.
 - **Search does not work:** paste a YouTube link instead.
 - **Phones cannot connect:** check that the phone is online, that the side panel says "Connected. Scan to request songs", and that you scan the QR code now on the screen. Try without a VPN or ad blocker.
 - **"Too many parties today":** the phone request server has a daily limit and is back at the time shown. Search and singing still work.

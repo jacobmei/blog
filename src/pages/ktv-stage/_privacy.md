@@ -4,7 +4,7 @@ title: 天音閣 KTV Stage 隱私權政策
 
 # 天音閣 KTV Stage 隱私權政策
 
-最後更新：2026 年 12 月 31 日　適用：Chrome 版 0.6.0 以上、網頁版　[English summary](#english-summary)
+最後更新：2027 年 1 月 1 日　適用：Chrome 版 0.6.0 以上、網頁版　[English summary](#english-summary)
 
 **自己唱歌時，天音閣不會把任何資料傳給開發者。** 不用註冊帳號，也沒有分析、廣告或追蹤程式。
 
@@ -21,6 +21,8 @@ title: 天音閣 KTV Stage 隱私權政策
 - 待播清單，以及最近 100 首的播畢清單：影片代碼、歌名、頻道名稱和點歌的暱稱。待播的歌還會記下點歌手機的隨機代碼，用來認出是誰點的和計算公平輪流；歌進入播畢清單時就去掉。
 - 手機點歌開啟時的房間密鑰，保留到關閉 Chrome 或關閉手機點歌；以及看過的公告編號。
 - 使用觀眾評分時，最近一首歌的評分和每個暱稱的平均星數。這些只保留到關閉 Chrome，清空播畢清單時也會清掉排行。
+
+**AI 去人聲**（預設關閉）在你的電腦上計算。影片的聲音和畫面只在記憶體裡停留幾秒，不會儲存，也不會傳給任何人；模型包含在擴充功能裡。
 
 你可以隨時刪除待播歌曲或清空播畢清單。移除擴充功能，就會刪除全部資料。
 
@@ -89,11 +91,12 @@ title: 天音閣 KTV Stage 隱私權政策
 
 ## English summary
 
-Last updated: December 31, 2026. Applies to the Chrome extension from version 0.6.0 and to the web version.
+Last updated: January 1, 2027. Applies to the Chrome extension from version 0.6.0 and to the web version.
 
 **When you sing by yourself, KTV Stage (天音閣 KTV Stage) sends nothing to its developer.** There is no account, analytics, advertising or tracking. Only after you press Turn On Phone Requests does data pass through our relay server, and it is encrypted first, so we cannot see songs, nicknames or messages.
 
 - **Stored in Chrome on your computer only, never synced:** sound settings, search option and interface language; per-song settings (by YouTube video ID, up to 1,000); and the waiting list and the last 100 requested songs, with video ID, title, channel and nickname. Waiting songs also keep the random code of the phone that requested them, to tell whose they are and for Fair Rotation. With audience scoring, also the ratings of the latest song and each nickname's average, kept only until Chrome is closed; clearing the history clears the leaderboard too. You can remove waiting songs or clear the history at any time. Removing the extension deletes all of it.
+- **AI Vocal Remover (off by default):** computed on your own computer, with a model that is part of the extension. Sound and picture stay in memory for a few seconds; nothing is stored or sent to anyone.
 - **Sent to YouTube:** the words you search for, and lookups of song titles and thumbnails (`www.youtube.com`, `i.ytimg.com`). Searches and title lookups are sent without your YouTube sign-in, but YouTube sees your IP address, as with any web page. [Google's privacy policy](https://policies.google.com/privacy) applies to this and to watching videos on YouTube. KTV Stage does not store what you search for.
 - **Phone requests (off until you turn them on):** the computer and the phones that join connect to `ktv.jacobmei.com`, which runs on Cloudflare and passes messages between them. **Encrypted, so that we cannot read it:** the title of the video being played (including videos you opened yourself), the waiting list, the history, the leaderboard, nicknames, sound settings, the playback volume, whether an ad is showing and can be skipped, and search results; and from phones, their requests and remote commands, nickname, searches, reactions, danmaku messages, ratings and random code. Reactions and danmaku messages are shown on the video and not stored. The key is in the QR code and the room link, and browsers do not send it to the server. **Anyone who has the link can see all of this and control playback, from anywhere**, so give it only to your guests. Choosing New Room or turning phone requests off makes the old link stop working.
 - **What the relay server does process:** IP addresses, connection times, and the size and number of messages. IP addresses are used to connect and to limit excessive connections; we do not record them. Cloudflare also processes this data to provide its service, see [Cloudflare's privacy policy](https://www.cloudflare.com/privacypolicy/). For each room only a hash that identifies the host and a deletion time are stored. They are deleted at once when the room is closed or replaced, otherwise 12 hours after the computer goes offline. Messages are not kept. When you turn phone requests on, the extension also reads a short notice (such as news of an outage) from `ktv.jacobmei.com`, without sending anything about you.

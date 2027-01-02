@@ -10,7 +10,7 @@ title: 天音閣 KTV Stage
 
 <div class="ktv-versions">
 <a class="ktv-web" href="https://ktv.jacobmei.com/sing/"><strong>網頁版</strong><span>不用安裝，打開就唱。電腦、手機、平板，還有能上網的電視都能放歌。</span><b>打開網頁版</b></a>
-<a class="ktv-chrome" href="https://chromewebstore.google.com/detail/cnlgelimdpfefhnnbipjijeleblicjjj"><strong>Chrome 版</strong><span>裝在電腦上。能升降 Key、調小原唱，搜尋整個 YouTube。</span><b>安裝 Chrome 版</b></a>
+<a class="ktv-chrome" href="https://chromewebstore.google.com/detail/cnlgelimdpfefhnnbipjijeleblicjjj"><strong>Chrome 版</strong><span>裝在電腦上。能用 AI 去人聲、升降 Key，搜尋整個 YouTube。</span><b>安裝 Chrome 版</b></a>
 </div>
 
 不確定選哪個，就先開網頁版唱一首。
@@ -22,6 +22,7 @@ title: 天音閣 KTV Stage
 | **用什麼放歌**                   | 電腦、手機、平板，或有瀏覽器的電視 | 電腦（Mac 或 Windows）   |
 | **找歌**                         | 內建熱門歌單，也能貼 YouTube 連結  | 搜尋整個 YouTube         |
 | **手機點歌、彈幕、評分**         | 有，最多 8 台                      | 有，最多 50 台           |
+| **AI 去人聲**                    | 沒有                               | 有（試驗中）             |
 | **升降 Key、調小原唱、情境模式** | 沒有                               | 有                       |
 
 ![一家人在客廳對著電視唱歌，電視上有點歌的 QR Code](/images/ktv-stage-v2-1-living-room.jpg)
@@ -55,13 +56,14 @@ title: 天音閣 KTV Stage
 
 ## Chrome 版：調成適合你的聲音
 
+- **AI 去人聲**（試驗中）：喜歡的 MV 直接唱，原唱可以一路調到 0%。全部在你的電腦上計算，聲音不會傳出去。
 - **升降 Key**：−6 到 +6 半音，速度不變。
-- **導唱音量**：把原唱調小，自己當主唱。
+- **導唱音量**：想留一點原唱帶著唱，就調到剛好的大小。
 - **速度**：0.85 到 1.15 倍，音高不變。
 - **情境模式**：原音、嗨歌、情歌、懷舊，一鍵切換。
 - **記住每首歌的設定**：下次播放自動套用。
 
-![升降 Key、速度、導唱音量和情境模式](/images/ktv-stage-v2-3-sound.jpg)
+![AI 去人聲、升降 Key、速度、導唱音量和情境模式](/images/ktv-stage-v3-3-sound.jpg)
 
 ## Chrome 版：找歌、排歌
 
@@ -73,7 +75,7 @@ title: 天音閣 KTV Stage
 
 在影片上移動滑鼠就會出現控制按鈕，全螢幕也能用。
 
-![在影片上直接升降 Key、調整導唱音量和切歌](/images/ktv-stage-v2-5-controls.jpg)
+![在影片上直接升降 Key、打開 AI 去人聲和切歌](/images/ktv-stage-v3-5-controls.jpg)
 
 **[安裝 Chrome 版](https://chromewebstore.google.com/detail/cnlgelimdpfefhnnbipjijeleblicjjj)**
 
@@ -94,7 +96,8 @@ title: 天音閣 KTV Stage
 **Chrome 版**
 
 - 要裝在電腦上（Mac 或 Windows，Chrome 116 以上）。手機和平板用來點歌和遙控。
-- 導唱音量不是 AI 人聲分離，效果依歌曲而不同。想要乾淨的伴奏，請直接選伴奏版影片。
+- AI 去人聲預設關閉，在導唱音量下面打開（0.7.0 版起）。聲音和畫面需要 3 到 8 秒準備，會顯示倒數。有時會留下一點和聲。
+- AI 去人聲需要夠快的電腦，跑不動時會改為只把原唱調小。這時想要乾淨的伴奏，請選伴奏版影片。
 - 不會自動略過廣告。
 - 搜尋依賴 YouTube 的網頁，YouTube 改版時可能暫時失效，這時仍然可以貼連結。
 
@@ -111,7 +114,7 @@ title: 天音閣 KTV Stage
 
 **KTV Stage: your living room is the karaoke bar.** One screen plays the songs, and everyone requests them by scanning a QR code with their phone. Free, with no app and no account needed. There are two versions:
 
-- **[Web version](https://ktv.jacobmei.com/sing/)** (in Chinese): nothing to install. Works on computers, phones, tablets and TVs with a web browser. Choose from a list of popular songs or paste a YouTube link. Phone requests, messages and ratings for up to 8 phones. No key change or Guide Vocal.
+- **[Web version](https://ktv.jacobmei.com/sing/)** (in Chinese): nothing to install. Works on computers, phones, tablets and TVs with a web browser. Choose from a list of popular songs or paste a YouTube link. Phone requests, messages and ratings for up to 8 phones. No AI Vocal Remover, key change or Guide Vocal.
 - **[Chrome extension](https://chromewebstore.google.com/detail/cnlgelimdpfefhnnbipjijeleblicjjj)**: for a computer. Searches all of YouTube and changes the sound. Up to 50 phones.
 
 Friends in different places can join too: share the page with its sound over Zoom or Google Meet, and send everyone the room link.
@@ -121,12 +124,13 @@ Friends in different places can join too: share the page with its sound over Zoo
 - Phone requests: request songs and use the remote, on Wi-Fi or mobile data. Messages are end-to-end encrypted
 - Applause and short messages fly onto the video, and everyone rates each song (people give the scores, not a machine)
 - Search for songs, or right-click a video link on YouTube to add it to the queue (version 0.6.1 and later)
+- AI Vocal Remover (beta, version 0.7.0 and later): turn the singer all the way down, computed on your own computer
 - Change the key, tempo and Guide Vocal level
 - Sound Presets: Original, Party, Love Song, Nostalgic
 - Settings are remembered for each song
 - Controls on the video, in fullscreen too
 
-The extension runs on a computer (Mac or Windows, Chrome 116 or later); phones and tablets are for requests and the remote. Guide Vocal is not AI vocal separation, so results vary by song. KTV Stage does not download video or audio, does not block ads and never skips them by itself. There are no lyrics.
+The extension runs on a computer (Mac or Windows, Chrome 116 or later); phones and tablets are for requests and the remote. The AI Vocal Remover is off by default and needs a fairly quick computer: sound and picture need 3 to 8 seconds to get ready, and some backing vocals may remain. If your computer cannot keep up, the singer is only turned down. KTV Stage does not download video or audio, does not block ads and never skips them by itself. There are no lyrics.
 
 [Support](/ktv-stage/support/#english) · [Privacy policy](/ktv-stage/privacy/#english-summary)
 
